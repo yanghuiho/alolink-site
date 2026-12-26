@@ -48,8 +48,8 @@ for f,secs in (('privacy',m.S),('terms',m.T)):
     secs=[(l,h.replace('{OFFICER_KO}',OFFICER['KO']).replace('{OFFICER_EN}',OFFICER['EN']).replace('{OFFICER_ES}',OFFICER['ES'])) for l,h in secs]
     open(os.path.join(root,'alolog',f+'.html'),'w').write(fix4(page(secs,brand='ALOLINK · Alolog',app='Alolog')))
 print('built')
-# 알로링크 앱(12.26): 한국어·영어 — 폴더 alolink
+# 알로링크 앱(12.26): 한국어·영어·스페인어·일본어 — 폴더 alolink
 m=importlib.import_module('alolink');os.makedirs(os.path.join(root,'alolink'),exist_ok=True)
-secs=[(l,h.replace('{OFFICER_KO}',OFFICER['KO']).replace('{OFFICER_EN}',OFFICER['EN'])) for l,h in m.S]
-open(os.path.join(root,'alolink','privacy.html'),'w').write(fix(page(secs,brand='ALOLINK',app='ALOLINK')))
+secs=[(l,h.replace('{OFFICER_KO}',OFFICER['KO']).replace('{OFFICER_EN}',OFFICER['EN']).replace('{OFFICER_ES}',OFFICER['ES'])) for l,h in m.S]
+open(os.path.join(root,'alolink','privacy.html'),'w').write(fix4(page(secs,brand='ALOLINK',app='ALOLINK')))
 print('alolink built')

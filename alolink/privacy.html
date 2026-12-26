@@ -1,12 +1,12 @@
 <!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ALOLINK</title><script>var APP="ALOLINK"</script><style>*{box-sizing:border-box}body{margin:0;font-family:Pretendard,-apple-system,'Segoe UI',Roboto,sans-serif;background:#140F29;color:#F2EEFF;line-height:1.7;word-break:keep-all}
 @font-face{font-family:Pretendard;src:url(../fonts/PretendardVariable.woff2) format('woff2');font-weight:45 920}
 .w{max-width:760px;margin:0 auto;padding:28px 20px 80px}.top{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px}
-.lang{margin-left:auto;display:flex;gap:6px}.lang button{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);color:#F2EEFF;border-radius:99px;padding:5px 12px;font:inherit;font-size:14px;cursor:pointer}.lang button.on{background:#CDBEFF;color:#241B45;border-color:#CDBEFF}
+.lang{margin-left:auto;display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px}.lang button{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);color:#F2EEFF;border-radius:99px;padding:5px 12px;font:inherit;font-size:14px;cursor:pointer}.lang button.on{background:#CDBEFF;color:#241B45;border-color:#CDBEFF}
 h1{font-size:28px;margin:28px 0 4px}.meta{color:#C9C1EA;font-size:14px;margin:0 0 20px}
 h2{font-size:18px;margin:26px 0 6px;color:#F2C878}p,li{font-size:15.5px;color:#E7E2FA}ul{padding-left:20px;margin:6px 0}
 .card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:12px 16px;margin:8px 0}
 a{color:#CDBEFF}section[data-l]{display:none}section[data-l].on{display:block}
-table{border-collapse:collapse;width:100%;font-size:14.5px;margin:6px 0}td,th{border:1px solid rgba(255,255,255,.15);padding:6px 8px;text-align:left;vertical-align:top}th{background:rgba(255,255,255,.06)}</style></head><body><div class="w"><div class="top">ALOLINK<div class="lang"><button data-l="ko">한국어</button><button data-l="en">English</button></div></div><section data-l="ko">
+table{border-collapse:collapse;width:100%;font-size:14.5px;margin:6px 0}td,th{border:1px solid rgba(255,255,255,.15);padding:6px 8px;text-align:left;vertical-align:top}th{background:rgba(255,255,255,.06)}.top{flex-wrap:wrap;row-gap:10px}.top>.lang button{white-space:nowrap;word-break:keep-all}html:lang(ja) body{word-break:normal;line-break:strict}td,th{overflow-wrap:anywhere}</style></head><body><div class="w"><div class="top">ALOLINK<div class="lang"><button data-l="ko">한국어</button><button data-l="en">English</button><button data-l="es">Español</button><button data-l="ja">日本語</button></div></div><section data-l="ko">
 <h1>개인정보 처리방침</h1>
 <p class="meta">알로링크 앱 · 알로링크 · 시행일: 출시일 · 2026년 12월 26일 작성 (초안 — 출시 전 법률 검토 후 확정)</p>
 <p>알로링크(이하 ‘회사’)는 가족·모임의 위치 공유와 안부 확인, 재난 대비 앱 알로링크(이하 ‘앱’)를 운영하며 「개인정보 보호법」, 「위치정보의 보호 및 이용 등에 관한 법률」 등 관련 법령을 지킵니다.</p>
@@ -151,4 +151,146 @@ table{border-collapse:collapse;width:100%;font-size:14.5px;margin:6px 0}td,th{bo
 
 <h2>11. Changes</h2>
 <p>We will announce changes in the app and on this page 7 days before they take effect.</p>
-</section></div><script>(function(){var q=new URLSearchParams(location.search).get('lang'),n=(navigator.language||'ko').slice(0,2),l=(q&&['ko','en'].indexOf(q)>=0?q:null)||(['ko','en'].indexOf(n)>=0?n:'en');function s(x){document.documentElement.lang=x;document.querySelectorAll('section[data-l]').forEach(function(e){e.classList.toggle('on',e.dataset.l===x)});document.querySelectorAll('.lang button').forEach(function(b){b.classList.toggle('on',b.dataset.l===x)});document.title=document.querySelector('section[data-l="'+x+'"] h1').textContent+' · '+APP}document.querySelectorAll('.lang button').forEach(function(b){b.onclick=function(){s(b.dataset.l);history.replaceState(null,'','?lang='+b.dataset.l)}});s(l)})()</script></body></html>
+</section><section data-l="es">
+<h1>Política de privacidad</h1>
+<p class="meta">App ALOLINK · ALOLINK · Vigente desde el lanzamiento · Redactada el 26 de diciembre de 2026 (borrador; se cerrará tras revisión legal)</p>
+<p>ALOLINK (“nosotros”) gestiona la app ALOLINK (la “app”), que sirve para compartir la ubicación con la familia y los grupos, saber si los demás están bien y prepararse ante desastres. Cumplimos la Ley de Protección de Datos Personales de Corea, la Ley de Información de Ubicación y las demás leyes aplicables.</p>
+
+<div class="card"><b>En resumen</b><ul>
+<li>Sin registro y sin anuncios. Puedes usar un apodo en lugar de tu nombre.</li>
+<li>Tu ubicación, tu estado y tu recorrido del día que ve tu grupo pasan por nuestro servidor <b>cerrados con la clave de tu grupo</b>. Nosotros no podemos abrirlos.</li>
+<li>Los números de teléfono de tu familia, tu tarjeta de rescate, el análisis de conducción y los registros de errores de la app se quedan <b>solo en tu teléfono</b>.</li>
+<li>El exceso de velocidad, la detección de trenes, los refugios más cercanos y la comprobación de alertas de desastre se calculan en tu teléfono, así que tu ubicación no se envía a nuestro servidor para ello.</li>
+</ul></div>
+
+<h2>1. Qué tratamos y para qué</h2>
+<table>
+<tr><th>Información</th><th>Finalidad</th><th>Dónde · cuánto tiempo</th></tr>
+<tr><td>Apodo, ubicación, batería, movimiento (a pie, en coche…), estado del “estoy bien”, llegadas y salidas de lugares, recorrido de hoy, resumen de conducción</td><td>Que los miembros del grupo se vean entre sí</td><td>Nuestro servidor (Cloudflare), cerrado con la clave del grupo. Recorridos 7 días; un grupo sin usar durante 30 días se borra</td></tr>
+<tr><td>Respuestas rápidas (¿Estás bien? · Estoy bien · Voy de camino · Llámame…), señales de buscar el teléfono (incluida la ubicación de quien busca)</td><td>Señales breves entre miembros del grupo</td><td>Servidor, cerrado, 7 días</td></tr>
+<tr><td>Ubicación en un enlace de “mostrar mi ubicación”</td><td>Que quien recibe el enlace pueda verte</td><td>Servidor, cerrado con la clave incluida en el enlace, hasta 24 horas o hasta que lo detengas</td></tr>
+<tr><td>Ubicación y apodo en un encuentro breve</td><td>Verse solo durante el tiempo fijado</td><td>Servidor, cerrado, hasta 48 horas. Los invitados web solo comparten mientras la página está abierta</td></tr>
+<tr><td>Rastros de cruce por Bluetooth: ID aleatorio, dónde se captó (redondeado a unos 10 m), hora, batería</td><td>Que los teléfonos ALOLINK cercanos lleven el último rastro de un familiar cuando su red no funciona</td><td>Servidor, 72 horas. Solo lo ve el grupo al que pertenece ese ID aleatorio</td></tr>
+<tr><td>Token de notificaciones</td><td>Activar tu teléfono cuando llegan noticias de la familia</td><td>Servidor → Google Firebase. Se borra al salir del grupo</td></tr>
+<tr><td>Números de teléfono de la familia (solo los que eliges de tus contactos), tarjeta de rescate (enfermedades, alergias…), historial de conducción y movimiento, registro de fallos de la app</td><td>Llamar, mostrar a los equipos de rescate, ver tu propio historial, autocomprobación</td><td>Solo en tu teléfono. Historial de movimiento 7 días</td></tr>
+</table>
+<p>Nuestro servidor nunca recibe datos de tarjetas o pagos, números de teléfono ni nombres. El Bluetooth solo emite un ID aleatorio.</p>
+
+<h2>2. Información de ubicación</h2>
+<ul>
+<li>Tu grupo solo ve tu ubicación mientras estás en un grupo con la opción de compartir activada. Puedes ocultarla, o mostrar solo tu barrio, en cualquier momento.</li>
+<li>El exceso de velocidad se calcula en tu teléfono con los límites de la red vial estándar del Ministerio de Territorio, Infraestructura y Transporte de Corea; los trenes y el metro, con datos de vías y estaciones descargados en tu teléfono. Solo el resultado entra en el resumen de conducción que ve tu grupo.</li>
+<li>Cuando alguien usa buscar el teléfono, su ubicación actual viaja dentro de la señal cerrada hasta tu teléfono. Tu teléfono solo suena si esa persona está a menos de 30 m, y no guarda su ubicación.</li>
+<li>Nuestro servidor recoge alertas de desastre de organismos públicos (Ministerio del Interior y Seguridad de Corea, Administración Meteorológica de Corea, USGS, GDACS); tu teléfono decide por sí mismo si una alerta afecta al lugar donde estás.</li>
+</ul>
+
+<h2>3. Permisos</h2>
+<ul>
+<li>Ubicación (incluido “permitir siempre”): mostrar a tu grupo dónde estás, avisos de lugares, vigilancia de actividad, búsqueda de refugios</li>
+<li>Actividad física: saber si vas a pie o en coche</li>
+<li>Bluetooth: transmisión por cruce (solo ID aleatorio)</li>
+<li>Notificaciones y notificaciones a pantalla completa: “estoy bien”, SOS, pantallas de confirmación</li>
+<li>Contactos: sin permiso; solo recibimos el número que eliges.</li>
+</ul>
+
+<h2>4. Encargados del tratamiento y transferencias internacionales</h2>
+<table>
+<tr><th>Destinatario</th><th>País</th><th>Datos</th><th>Finalidad</th></tr>
+<tr><td>Cloudflare, Inc.</td><td>EE. UU. y otros</td><td>Datos de grupo cerrados, rastros de cruce, tokens de notificaciones, dirección IP</td><td>Funcionamiento del servidor de relevo</td></tr>
+<tr><td>Google LLC (Firebase)</td><td>EE. UU.</td><td>Token de notificaciones</td><td>Notificaciones para activar el teléfono</td></tr>
+<tr><td>Google LLC (Maps)</td><td>EE. UU.</td><td>Coordenadas de la zona que se está viendo, dirección IP</td><td>Google Maps en la app, en las páginas web de enlaces y encuentros, y Street View (app Google Maps)</td></tr>
+</table>
+<p>Todas las transferencias usan conexiones cifradas (HTTPS). Descargar la lista de refugios, los mapas sin conexión o los datos de límites de velocidad y vías no envía ningún dato del usuario.</p>
+
+<h2>5. Conservación y eliminación</h2>
+<p>Los datos del servidor se borran automáticamente al terminar los plazos indicados. Al salir de un grupo se borran tu buzón y tu token de notificaciones. Los datos de tu teléfono se eliminan al desinstalar la app.</p>
+
+<h2>6. Cesión a terceros</h2>
+<p>No cedemos tu información a terceros. Cuando pulsas SOS, es tu propio teléfono el que envía un SMS a las personas que elegiste y llama directamente a emergencias.</p>
+
+<h2>7. Tus derechos</h2>
+<p>En la app puedes ocultar tu ubicación, salir de un grupo o borrar tu historial. Para cualquier otra cosa, escríbenos a la dirección de abajo; respondemos en un plazo de 10 días hábiles.</p>
+
+<h2>8. Menores</h2>
+<p>Para menores de 14 años, un padre, madre o tutor debe crear el grupo y configurar la app junto con ellos. No recogemos por separado información de menores.</p>
+
+<h2>9. Responsable de privacidad</h2>
+<p>Responsable: Representante de ALOLINK (responsable de privacidad) · Correo: <a href="mailto:alolink.dev@gmail.com">alolink.dev@gmail.com</a></p>
+
+<h2>10. Fuentes de datos</h2>
+<p>Mapas © colaboradores de OpenStreetMap · Protomaps · Google. Límites de velocidad: datos estándar de nodos y enlaces del Ministerio de Territorio, Infraestructura y Transporte de Corea. Refugios: Ministerio del Interior y Seguridad de Corea. Alertas de desastre: Ministerio del Interior y Seguridad de Corea, Administración Meteorológica de Corea, USGS, GDACS.</p>
+
+<h2>11. Cambios</h2>
+<p>Anunciaremos los cambios en la app y en esta página 7 días antes de que entren en vigor.</p>
+</section><section data-l="ja">
+<h1>プライバシーポリシー</h1>
+<p class="meta">ALOLINKアプリ · ALOLINK · 公開日から適用 · 2026年12月26日作成（草案。法務確認後に確定）</p>
+<p>ALOLINK（以下「当社」）は、家族やグループとの位置共有、お互いの安否確認、災害への備えのためのアプリ「ALOLINK」（以下「本アプリ」）を運営しています。当社は韓国の個人情報保護法、位置情報法その他の関係法令を守ります。</p>
+
+<div class="card"><b>ひと目でわかるポイント</b><ul>
+<li>会員登録も広告もありません。本名の代わりにニックネームを使えます。</li>
+<li>グループに見せる位置・状態・今日の移動経路は、<b>グループの鍵でかけたまま</b>当社のサーバーを通ります。当社は中身を開けません。</li>
+<li>家族の電話番号、救助カード、運転の分析、アプリのエラー記録は<b>あなたのスマホの中だけ</b>に保存されます。</li>
+<li>速度超過・列車の判定、近くの避難所探し、災害警報が今いる場所に当たるかどうかは、すべてスマホの中で計算するため、そのために位置をサーバーへ送ることはありません。</li>
+</ul></div>
+
+<h2>1. 扱う情報と目的</h2>
+<table>
+<tr><th>情報</th><th>目的</th><th>保存先・期間</th></tr>
+<tr><td>ニックネーム、位置、バッテリー、移動の様子（徒歩・運転など）、安否の状態、場所への到着・出発、今日の経路、運転のまとめ</td><td>グループのメンバー同士で見られるようにするため</td><td>当社サーバー（Cloudflare）、グループの鍵でかけて保存。経路は7日、30日使われないグループは削除</td></tr>
+<tr><td>クイック返信（大丈夫？・大丈夫です・向かっています・電話してなど）、スマホを探す合図（探す人の位置を含む）</td><td>グループのメンバー間の短い合図</td><td>サーバー、鍵付き、7日</td></tr>
+<tr><td>「位置を見せる」リンクの位置</td><td>リンクを受け取った人があなたを見られるようにするため</td><td>サーバー、リンク内の鍵でかけて保存、最長24時間またはあなたが止めるまで</td></tr>
+<tr><td>短い待ち合わせでの位置とニックネーム</td><td>決めた時間だけお互いを見るため</td><td>サーバー、鍵付き、最長48時間。Webの参加者はページを開いている間だけ共有</td></tr>
+<tr><td>Bluetoothのすれ違い記録：ランダムID、受信した場所（約10mに丸める）、時刻、バッテリー</td><td>家族の通信が途切れたとき、近くのALOLINKスマホが最後の手がかりを運ぶため</td><td>サーバー、72時間。そのランダムIDが属するグループだけが見られます</td></tr>
+<tr><td>通知トークン</td><td>家族からの知らせが届いたときにスマホを起こすため</td><td>サーバー → Google Firebase。グループを抜けると削除</td></tr>
+<tr><td>家族の電話番号（連絡先から選んだものだけ）、救助カード（持病・アレルギーなど）、運転・移動の記録、アプリのクラッシュ記録</td><td>電話をかける、救助隊に見せる、自分の記録を見る、自己点検</td><td>スマホの中だけ。移動の記録は7日</td></tr>
+</table>
+<p>当社サーバーはカード・決済情報、電話番号、名前を一切受け取りません。Bluetoothで送るのはランダムIDだけです。</p>
+
+<h2>2. 位置情報</h2>
+<ul>
+<li>あなたの位置がグループに見えるのは、共有をオンにしたグループに入っている間だけです。いつでも隠したり、町名だけ見せたりできます。</li>
+<li>速度超過は、韓国国土交通部の標準道路網の制限速度をもとにスマホの中で判定し、列車・地下鉄はスマホに入れた線路・駅のデータで判定します。グループが見る運転のまとめには結果だけが入ります。</li>
+<li>誰かが「スマホを探す」を使うと、その人の今の位置が鍵付きの合図に入ってあなたのスマホに届きます。その人が30m以内にいるときだけ音が鳴り、位置は残しません。</li>
+<li>当社サーバーは公的機関（韓国行政安全部、韓国気象庁、USGS、GDACS）の災害警報を集め、その警報が今いる場所に当たるかどうかはスマホが自分で判断します。</li>
+</ul>
+
+<h2>3. 権限</h2>
+<ul>
+<li>位置（「常に許可」を含む）：グループに位置を見せる、場所のお知らせ、外出の見守り、避難所探し</li>
+<li>身体活動：歩いているか運転しているかを知るため</li>
+<li>Bluetooth：すれ違いの中継（ランダムIDのみ）</li>
+<li>通知・全画面通知：安否確認、SOS、確認画面</li>
+<li>連絡先：権限は使いません。あなたが選んだ番号ひとつだけを受け取ります。</li>
+</ul>
+
+<h2>4. 委託先と国外への移転</h2>
+<table>
+<tr><th>移転先</th><th>国</th><th>項目</th><th>目的</th></tr>
+<tr><td>Cloudflare, Inc.</td><td>米国ほか</td><td>鍵付きのグループデータ、すれ違い記録、通知トークン、IPアドレス</td><td>中継サーバーの運営</td></tr>
+<tr><td>Google LLC (Firebase)</td><td>米国</td><td>通知トークン</td><td>スマホを起こす通知</td></tr>
+<tr><td>Google LLC (Maps)</td><td>米国</td><td>表示している地域の座標、IPアドレス</td><td>アプリ内、リンク・待ち合わせのWebページのGoogleマップ、ストリートビュー（Googleマップアプリ）</td></tr>
+</table>
+<p>すべての移転は暗号化された通信（HTTPS）で行います。避難所リスト、オフライン地図、制限速度・線路データのダウンロードでは利用者の情報を送りません。</p>
+
+<h2>5. 保存期間と削除</h2>
+<p>サーバーのデータは上の期間が過ぎると自動で削除されます。グループを抜けると、あなたの保管箱と通知トークンが削除されます。スマホの中のデータはアプリを削除すると消えます。</p>
+
+<h2>6. 第三者への提供</h2>
+<p>あなたの情報を第三者に提供しません。SOSを押すと、あなた自身のスマホが選んだ人にSMSを送り、緊急通報先に直接電話をかけます。</p>
+
+<h2>7. あなたの権利</h2>
+<p>アプリの中で位置を隠す、グループを抜ける、記録を消すことができます。そのほかのことは下記までご連絡ください。10営業日以内にお返事します。</p>
+
+<h2>8. 子ども</h2>
+<p>14歳未満のお子さまは、保護者がグループを作り、一緒にアプリを設定してください。お子さまの情報を別に集めることはありません。</p>
+
+<h2>9. 個人情報保護責任者</h2>
+<p>責任者：ALOLINK代表（個人情報保護責任者） · メール：<a href="mailto:alolink.dev@gmail.com">alolink.dev@gmail.com</a></p>
+
+<h2>10. データの出典</h2>
+<p>地図 © OpenStreetMap contributors · Protomaps · Google。制限速度：韓国国土交通部 標準ノードリンクデータ。避難所：韓国行政安全部。災害警報：韓国行政安全部、韓国気象庁、USGS、GDACS。</p>
+
+<h2>11. 変更</h2>
+<p>変更は、適用の7日前にアプリとこのページでお知らせします。</p>
+</section></div><script>(function(){var q=new URLSearchParams(location.search).get('lang'),n=(navigator.language||'ko').slice(0,2),l=(q&&['ko','en','es','ja'].indexOf(q)>=0?q:null)||(['ko','en','es','ja'].indexOf(n)>=0?n:'en');function s(x){document.documentElement.lang=x;document.querySelectorAll('section[data-l]').forEach(function(e){e.classList.toggle('on',e.dataset.l===x)});document.querySelectorAll('.lang button').forEach(function(b){b.classList.toggle('on',b.dataset.l===x)});document.title=document.querySelector('section[data-l="'+x+'"] h1').textContent+' · '+APP}document.querySelectorAll('.lang button').forEach(function(b){b.onclick=function(){s(b.dataset.l);history.replaceState(null,'','?lang='+b.dataset.l)}});s(l)})()</script></body></html>
