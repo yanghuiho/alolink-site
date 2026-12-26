@@ -1,0 +1,27 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1"><meta name="robots" content="noindex"><title>거리 모습</title>
+<style>@font-face{font-family:Pretendard;src:url(../fonts/PretendardVariable.woff2) format('woff2');font-weight:45 920}
+html,body{margin:0;height:100%;background:#14112E;overflow:hidden}#p{position:absolute;inset:0;opacity:0;transition:opacity .7s}#p.on{opacity:1}
+#m{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:32px;text-align:center;font:600 17px/1.6 Pretendard,sans-serif;color:#F2EFFF;word-break:keep-all;opacity:0;transition:opacity .7s;pointer-events:none}#m.on{opacity:1}</style></head>
+<body><div id="p"></div><div id="m"></div><script>
+// 알로링크 앱 안에서만 여는 거리뷰 쪽. 좌표는 # 뒤에 있어 이 홈페이지 서버로는 오지 않음 (네이버 거리뷰에만 씀)
+(function(){
+var T={ko:['거리 모습을 불러오고 있어요','이 근처에는 거리 모습이 없어요'],en:['Loading street view','No street view near here'],es:['Cargando la vista de calle','No hay vista de calle cerca de aquí'],ja:['ストリートビューを読み込んでいます','この近くにはストリートビューがありません']};
+var t=T[new URLSearchParams(location.search).get('l')]||T.en,m=document.getElementById('m'),el=document.getElementById('p'),h=location.hash.slice(1).split(','),lat=+h[0],lon=+h[1],shown=false,over=false;
+function say(s){m.textContent=s;m.className='on'}
+function fail(){if(over||shown)return;over=true;document.title='fail'}   // 앱이 이 제목을 보고 구글 거리뷰로 바꿔 줌
+function none(){if(over||shown)return;over=true;say(t[1])}
+if(!h[0]||!h[1]||!isFinite(lat)||!isFinite(lon)){say(t[1]);return}
+say(t[0]);window.navermap_authFailure=fail;var late=setTimeout(fail,15000);
+function start(){
+ try{
+  var N=naver.maps,at=new N.LatLng(lat,lon),pano=new N.Panorama(el,{position:at,size:new N.Size(innerWidth,innerHeight),pov:{pan:0,tilt:0,fov:100},flightSpot:false,aroundControl:false,zoomControl:false});
+  function show(){clearTimeout(late);if(over||shown)return;shown=true;el.className='on';m.className='';
+   try{var v=pano.getProjection().fromCoordToPov(at);if(v&&isFinite(v.pan))pano.setPov({pan:v.pan,tilt:0,fov:100})}catch(e){}}   // 그 자리를 바라보게
+  N.Event.addListener(pano,'pano_changed',show);
+  N.Event.addListener(pano,'pano_status',function(s){if(String(s&&s.status||s)==='ERROR'){clearTimeout(late);none()}});
+  addEventListener('resize',function(){pano.setSize(new N.Size(innerWidth,innerHeight))});
+ }catch(e){fail()}}
+var s=document.createElement('script');s.src='https://oapi.map.naver.com/openapi/v3/maps.js?ncpKeyId=9lymahn02n&submodules=panorama';s.onerror=fail;
+s.onload=function(){if(!window.naver||!naver.maps)return fail();if(naver.maps.jsContentLoaded||naver.maps.Panorama)start();else naver.maps.onJSContentLoaded=start};
+document.head.appendChild(s)})()
+</script></body></html>

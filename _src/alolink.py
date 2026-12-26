@@ -45,7 +45,8 @@ KO = """
 <tr><th>받는 곳</th><th>나라</th><th>항목</th><th>목적</th></tr>
 <tr><td>Cloudflare, Inc.</td><td>미국 등</td><td>잠긴 그룹 자료, 스치기 흔적, 알림 번호, 접속 주소</td><td>중계 서버 운영</td></tr>
 <tr><td>Google LLC (Firebase)</td><td>미국</td><td>알림 번호</td><td>폰 깨우기 알림</td></tr>
-<tr><td>Google LLC (지도)</td><td>미국</td><td>지도를 보는 곳의 좌표, 접속 주소</td><td>앱 안 구글 지도, 링크·모임 웹 페이지의 구글 지도, 거리 모습(구글 지도 앱)</td></tr>
+<tr><td>네이버클라우드 (지도)</td><td>한국</td><td>지도를 보는 곳의 좌표, 접속 주소</td><td>앱 안 한국 지도와 거리 모습</td></tr>
+<tr><td>Google LLC (지도)</td><td>미국</td><td>지도를 보는 곳의 좌표, 접속 주소</td><td>앱 안 외국 지도, 링크·모임 웹 페이지의 구글 지도, 외국 거리 모습(구글 지도 앱)</td></tr>
 </table>
 <p>모두 암호화 통신(HTTPS)으로 보냅니다. 대피소 목록, 오프라인 지도, 제한속도·철길 자료를 받을 때는 이용자 정보를 보내지 않습니다.</p>
 
@@ -121,7 +122,8 @@ EN = """
 <tr><th>Recipient</th><th>Country</th><th>Items</th><th>Purpose</th></tr>
 <tr><td>Cloudflare, Inc.</td><td>USA and others</td><td>Locked group data, pass-by traces, notification tokens, IP address</td><td>Running the relay server</td></tr>
 <tr><td>Google LLC (Firebase)</td><td>USA</td><td>Notification token</td><td>Wake-up notifications</td></tr>
-<tr><td>Google LLC (Maps)</td><td>USA</td><td>Coordinates of the area being viewed, IP address</td><td>Google Maps in the app, on link and meetup web pages, and street view (Google Maps app)</td></tr>
+<tr><td>NAVER Cloud Corp. (Maps)</td><td>South Korea</td><td>Coordinates of the area being viewed, IP address</td><td>Maps and street view in Korea, in the app</td></tr>
+<tr><td>Google LLC (Maps)</td><td>USA</td><td>Coordinates of the area being viewed, IP address</td><td>Maps outside Korea in the app, on link and meetup web pages, and street view outside Korea (Google Maps app)</td></tr>
 </table>
 <p>All transfers use encrypted connections (HTTPS). Downloading the shelter list, offline maps, or speed-limit and rail data sends no user information.</p>
 
@@ -195,7 +197,8 @@ ES = """
 <tr><th>Destinatario</th><th>País</th><th>Datos</th><th>Finalidad</th></tr>
 <tr><td>Cloudflare, Inc.</td><td>EE. UU. y otros</td><td>Datos de grupo cerrados, rastros de cruce, tokens de notificaciones, dirección IP</td><td>Funcionamiento del servidor de relevo</td></tr>
 <tr><td>Google LLC (Firebase)</td><td>EE. UU.</td><td>Token de notificaciones</td><td>Notificaciones para activar el teléfono</td></tr>
-<tr><td>Google LLC (Maps)</td><td>EE. UU.</td><td>Coordenadas de la zona que se está viendo, dirección IP</td><td>Google Maps en la app, en las páginas web de enlaces y encuentros, y Street View (app Google Maps)</td></tr>
+<tr><td>NAVER Cloud Corp. (mapas)</td><td>Corea del Sur</td><td>Coordenadas de la zona que se está viendo, dirección IP</td><td>Mapas y vista de calle de Corea en la app</td></tr>
+<tr><td>Google LLC (Maps)</td><td>EE. UU.</td><td>Coordenadas de la zona que se está viendo, dirección IP</td><td>Mapas fuera de Corea en la app, en las páginas web de enlaces y encuentros, y Street View fuera de Corea (app Google Maps)</td></tr>
 </table>
 <p>Todas las transferencias usan conexiones cifradas (HTTPS). Descargar la lista de refugios, los mapas sin conexión o los datos de límites de velocidad y vías no envía ningún dato del usuario.</p>
 
@@ -268,7 +271,8 @@ JA = """
 <tr><th>移転先</th><th>国</th><th>項目</th><th>目的</th></tr>
 <tr><td>Cloudflare, Inc.</td><td>米国ほか</td><td>鍵付きのグループデータ、すれ違い記録、通知トークン、IPアドレス</td><td>中継サーバーの運営</td></tr>
 <tr><td>Google LLC (Firebase)</td><td>米国</td><td>通知トークン</td><td>スマホを起こす通知</td></tr>
-<tr><td>Google LLC (Maps)</td><td>米国</td><td>表示している地域の座標、IPアドレス</td><td>アプリ内、リンク・待ち合わせのWebページのGoogleマップ、ストリートビュー（Googleマップアプリ）</td></tr>
+<tr><td>NAVER Cloud Corp.（地図）</td><td>韓国</td><td>表示している地域の座標、IPアドレス</td><td>アプリ内の韓国の地図とストリートビュー</td></tr>
+<tr><td>Google LLC (Maps)</td><td>米国</td><td>表示している地域の座標、IPアドレス</td><td>アプリ内の韓国以外の地図、リンク・待ち合わせのWebページのGoogleマップ、韓国以外のストリートビュー（Googleマップアプリ）</td></tr>
 </table>
 <p>すべての移転は暗号化された通信（HTTPS）で行います。避難所リスト、オフライン地図、制限速度・線路データのダウンロードでは利用者の情報を送りません。</p>
 
