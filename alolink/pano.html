@@ -5,7 +5,7 @@ html,body{margin:0;height:100%;background:#14112E;overflow:hidden}#p{position:ab
 <body><div id="p"></div><div id="m"></div><script>
 // 알로링크 앱 안에서만 여는 거리뷰 쪽. 좌표는 # 뒤에 있어 이 홈페이지 서버로는 오지 않음 (네이버 거리뷰에만 씀)
 (function(){
-var T={ko:['거리 모습을 불러오고 있어요','이 근처에는 거리 모습이 없어요'],en:['Loading street view','No street view near here'],es:['Cargando la vista de calle','No hay vista de calle cerca de aquí'],ja:['ストリートビューを読み込んでいます','この近くにはストリートビューがありません']};
+var T={ko:['로드뷰를 불러오고 있어요','이 근처에는 로드뷰가 없어요'],en:['Loading street view','No street view near here'],es:['Cargando la vista de calle','No hay vista de calle cerca de aquí'],ja:['ストリートビューを読み込んでいます','この近くにはストリートビューがありません']};
 var t=T[new URLSearchParams(location.search).get('l')]||T.en,m=document.getElementById('m'),el=document.getElementById('p'),h=location.hash.slice(1).split(','),lat=+h[0],lon=+h[1],shown=false,over=false;
 function say(s){m.textContent=s;m.className='on'}
 function fail(){if(over||shown)return;over=true;document.title='fail'}   // 앱이 이 제목을 보고 구글 거리뷰로 바꿔 줌

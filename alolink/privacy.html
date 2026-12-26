@@ -21,7 +21,7 @@ table{border-collapse:collapse;width:100%;font-size:14.5px;margin:6px 0}td,th{bo
 <h2>1. 처리하는 정보와 목적</h2>
 <table>
 <tr><th>정보</th><th>목적</th><th>어디에 · 얼마나</th></tr>
-<tr><td>별명, 위치, 배터리, 이동 모습(걷기·차 등), 안부 상태, 장소 도착·떠남, 오늘 다닌 길, 운전 요약</td><td>그룹 사람끼리 위치·안부 보기</td><td>그룹 열쇠로 잠근 채 회사 서버(Cloudflare). 다닌 길 7일, 그룹을 30일 안 쓰면 지움</td></tr>
+<tr><td>별명, 위치, 배터리, 이동 모습(걷기·차 등), 안부 상태와 재난 때 직접 고른 필요한 것(다쳤어요·물·음식·약 등), 장소 도착·떠남, 오늘 다닌 길, 운전 요약</td><td>그룹 사람끼리 위치·안부 보기</td><td>그룹 열쇠로 잠근 채 회사 서버(Cloudflare). 다닌 길 7일, 그룹을 30일 안 쓰면 지움</td></tr>
 <tr><td>빠른 답(괜찮아?·괜찮아요·가는 중·전화해 줘 등), 폰 찾기 신호(찾는 사람의 위치 포함)</td><td>그룹 사람끼리 짧은 신호 주고받기</td><td>그룹 열쇠로 잠근 채 서버, 7일</td></tr>
 <tr><td>위치 보여 주기 링크의 위치</td><td>링크를 받은 사람이 내 위치 보기</td><td>링크 안 열쇠로 잠근 채 서버, 최대 24시간 또는 직접 끌 때까지</td></tr>
 <tr><td>약속의 장소·시간·별명·위치</td><td>약속 사람끼리 어디쯤인지 보기</td><td>잠근 채 서버. 위치는 약속 1시간 전부터 2시간 뒤까지, ‘출발했어요’를 누른 사람만 보임. 끝나면 모두 지움. 웹으로 들어온 사람은 페이지를 연 동안만</td></tr>
@@ -55,8 +55,8 @@ table{border-collapse:collapse;width:100%;font-size:14.5px;margin:6px 0}td,th{bo
 <tr><th>받는 곳</th><th>나라</th><th>항목</th><th>목적</th></tr>
 <tr><td>Cloudflare, Inc.</td><td>미국 등</td><td>잠긴 그룹 자료, 스치기 흔적, 알림 번호, 접속 주소</td><td>중계 서버 운영</td></tr>
 <tr><td>Google LLC (Firebase)</td><td>미국</td><td>알림 번호, 재난 소식 지역</td><td>폰 깨우기 알림, 재난 지역 알림</td></tr>
-<tr><td>네이버클라우드 (지도)</td><td>한국</td><td>지도를 보는 곳의 좌표, 접속 주소</td><td>앱 안 한국 지도와 거리 모습, 약속 웹 페이지의 한국 지도</td></tr>
-<tr><td>Google LLC (지도)</td><td>미국</td><td>지도를 보는 곳의 좌표, 접속 주소</td><td>앱 안 외국 지도, 링크·약속 웹 페이지의 구글 지도, 외국 거리 모습(구글 지도 앱)</td></tr>
+<tr><td>네이버클라우드 (지도)</td><td>한국</td><td>지도를 보는 곳의 좌표, 접속 주소</td><td>앱 안 한국 지도와 로드뷰, 약속 웹 페이지의 한국 지도</td></tr>
+<tr><td>Google LLC (지도)</td><td>미국</td><td>지도를 보는 곳의 좌표, 접속 주소</td><td>앱 안 외국 지도, 링크·약속 웹 페이지의 구글 지도, 외국 로드뷰(구글 지도 앱)</td></tr>
 </table>
 <p>모두 암호화 통신(HTTPS)으로 보냅니다. 대피소 목록, 오프라인 지도, 제한속도·철길 자료를 받을 때는 이용자 정보를 보내지 않습니다.</p>
 
@@ -98,7 +98,7 @@ table{border-collapse:collapse;width:100%;font-size:14.5px;margin:6px 0}td,th{bo
 <h2>1. What we process and why</h2>
 <table>
 <tr><th>Information</th><th>Purpose</th><th>Where · how long</th></tr>
-<tr><td>Nickname, location, battery, movement (walking, driving…), check-in status, place arrivals and departures, today’s path, driving summary</td><td>Letting group members see each other</td><td>Our server (Cloudflare), locked with the group key. Paths 7 days; a group unused for 30 days is deleted</td></tr>
+<tr><td>Nickname, location, battery, movement (walking, driving…), check-in status and the needs you choose in a disaster (injured, water, food, medicine…), place arrivals and departures, today’s path, driving summary</td><td>Letting group members see each other</td><td>Our server (Cloudflare), locked with the group key. Paths 7 days; a group unused for 30 days is deleted</td></tr>
 <tr><td>Quick replies (Are you OK? · I’m OK · On my way · Call me…), find-my-phone signals (including the finder’s location)</td><td>Short signals between group members</td><td>Server, locked, 7 days</td></tr>
 <tr><td>Location in a “show my location” link</td><td>Letting the link’s recipient see you</td><td>Server, locked with the key inside the link, up to 24 hours or until you stop it</td></tr>
 <tr><td>Meetup place, time, nicknames and locations</td><td>Seeing where everyone is on the way to a meetup</td><td>Server, locked. Locations are visible only from 1 hour before to 2 hours after, and only for people who tapped “On my way”. Everything is deleted when it ends. Web guests share only while the page is open</td></tr>
@@ -172,7 +172,7 @@ table{border-collapse:collapse;width:100%;font-size:14.5px;margin:6px 0}td,th{bo
 <h2>1. Qué tratamos y para qué</h2>
 <table>
 <tr><th>Información</th><th>Finalidad</th><th>Dónde · cuánto tiempo</th></tr>
-<tr><td>Apodo, ubicación, batería, movimiento (a pie, en coche…), estado del “estoy bien”, llegadas y salidas de lugares, recorrido de hoy, resumen de conducción</td><td>Que los miembros del grupo se vean entre sí</td><td>Nuestro servidor (Cloudflare), cerrado con la clave del grupo. Recorridos 7 días; un grupo sin usar durante 30 días se borra</td></tr>
+<tr><td>Apodo, ubicación, batería, movimiento (a pie, en coche…), estado del “estoy bien” y lo que indiques necesitar en un desastre (herido, agua, comida, medicinas…), llegadas y salidas de lugares, recorrido de hoy, resumen de conducción</td><td>Que los miembros del grupo se vean entre sí</td><td>Nuestro servidor (Cloudflare), cerrado con la clave del grupo. Recorridos 7 días; un grupo sin usar durante 30 días se borra</td></tr>
 <tr><td>Respuestas rápidas (¿Estás bien? · Estoy bien · Voy de camino · Llámame…), señales de buscar el teléfono (incluida la ubicación de quien busca)</td><td>Señales breves entre miembros del grupo</td><td>Servidor, cerrado, 7 días</td></tr>
 <tr><td>Ubicación en un enlace de “mostrar mi ubicación”</td><td>Que quien recibe el enlace pueda verte</td><td>Servidor, cerrado con la clave incluida en el enlace, hasta 24 horas o hasta que lo detengas</td></tr>
 <tr><td>Lugar, hora, apodos y ubicaciones de un encuentro</td><td>Ver por dónde va cada uno</td><td>Servidor, cerrado. Las ubicaciones se ven solo desde 1 hora antes hasta 2 horas después, y solo de quienes tocaron «Ya salí». Todo se borra al terminar. Los invitados web solo comparten mientras la página está abierta</td></tr>
@@ -246,7 +246,7 @@ table{border-collapse:collapse;width:100%;font-size:14.5px;margin:6px 0}td,th{bo
 <h2>1. 扱う情報と目的</h2>
 <table>
 <tr><th>情報</th><th>目的</th><th>保存先・期間</th></tr>
-<tr><td>ニックネーム、位置、バッテリー、移動の様子（徒歩・運転など）、安否の状態、場所への到着・出発、今日の経路、運転のまとめ</td><td>グループのメンバー同士で見られるようにするため</td><td>当社サーバー（Cloudflare）、グループの鍵でかけて保存。経路は7日、30日使われないグループは削除</td></tr>
+<tr><td>ニックネーム、位置、バッテリー、移動の様子（徒歩・運転など）、安否の状態と、災害時に自分で選んだ必要なもの（けが・水・食べ物・薬など）、場所への到着・出発、今日の経路、運転のまとめ</td><td>グループのメンバー同士で見られるようにするため</td><td>当社サーバー（Cloudflare）、グループの鍵でかけて保存。経路は7日、30日使われないグループは削除</td></tr>
 <tr><td>クイック返信（大丈夫？・大丈夫です・向かっています・電話してなど）、スマホを探す合図（探す人の位置を含む）</td><td>グループのメンバー間の短い合図</td><td>サーバー、鍵付き、7日</td></tr>
 <tr><td>「位置を見せる」リンクの位置</td><td>リンクを受け取った人があなたを見られるようにするため</td><td>サーバー、リンク内の鍵でかけて保存、最長24時間またはあなたが止めるまで</td></tr>
 <tr><td>約束の場所・時間・ニックネーム・位置</td><td>約束に向かう人どうしが今どこかを見るため</td><td>サーバー、鍵付き。位置は1時間前から2時間後まで、「出発しました」を押した人だけ表示。終わるとすべて削除。Webの参加者はページを開いている間だけ共有</td></tr>
