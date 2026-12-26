@@ -1,0 +1,33 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><meta name="referrer" content="strict-origin-when-cross-origin"><title>알로링크 초대</title><style>@font-face{font-family:Pretendard;src:url(../fonts/PretendardVariable.woff2) format('woff2');font-weight:45 920}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}html,body{height:100%;background:#0E0C24;color:#F2EFFF;font:500 16px/1.5 Pretendard,'Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif;word-break:keep-all}
+button,input{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none}.hide{display:none!important}
+.btn{height:50px;border-radius:16px;font-weight:700;padding:0 14px;background:rgba(255,255,255,.08);border:1px solid rgba(201,187,255,.35);width:100%}.btn.pri{background:linear-gradient(90deg,#C9BBFF,#FFC9A8);color:#14112E;border:0}
+.pair{display:flex;gap:8px}.pair>*{flex:1 1 0;min-width:0}.t13{font-size:14px;color:#CFC8EE;line-height:1.55}.c{text-align:center}
+input{width:100%;height:50px;border-radius:14px;border:1px solid rgba(201,187,255,.35);background:rgba(255,255,255,.07);padding:0 14px;font-size:16px;color-scheme:dark}
+.card{background:rgba(255,255,255,.06);border:1px solid rgba(201,187,255,.22);border-radius:20px;padding:14px 16px}
+.brand{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:#CFC8EE}.brand i{width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#FFE7B8,#C9BBFF 50%,#5B4BB5)}
+main{max-width:460px;margin:0 auto;min-height:100%;padding:28px 20px;display:flex;flex-direction:column;justify-content:center;gap:14px;background:radial-gradient(120% 60% at 50% 0,#2A2360,transparent 70%)}h1{font-size:24px;line-height:1.4;font-weight:800}</style></head><body>
+<main>
+<div class="brand"><i></i>ALOLINK</div><h1 id="h"></h1><div class="t13" id="s"></div>
+<button class="btn pri" id="o" data-t="open"></button><button class="btn" id="c" data-t="copy"></button>
+<div class="card t13" id="g"></div></main><script>
+// 가족·그룹 초대 쪽. 열쇠는 주소의 # 뒤에만 있어 이 홈페이지 서버로는 오지 않음
+const W={open:['앱에서 열기','Open in the app','Abrir en la app','アプリで開く'],copy:['초대 코드 복사','Copy invite code','Copiar código','招待コードをコピー'],copied:['복사했어요','Copied','Copiado','コピーしました'],
+h:['‘{0}’ 그룹에 초대받았어요','You\'re invited to “{0}”','Te invitaron a «{0}»','「{0}」グループに招待されました'],hn:['그룹에 초대받았어요','You\'re invited to a group','Te invitaron a un grupo','グループに招待されました'],
+s:['들어가면 서로의 위치와 안부를 볼 수 있어요. 내 위치는 언제든 가릴 수 있어요.','Once you join, you can see each other\'s location and status. You can hide yours anytime.','Al entrar verán la ubicación y el estado de todos. Puedes ocultar la tuya cuando quieras.','参加するとお互いの位置と安否が見えます。自分の位置はいつでも隠せます。'],
+g:['앱이 없으면 먼저 알로링크를 깔고, 이 링크를 다시 눌러 주세요.','No app yet? Install ALOLINK first, then tap this link again.','¿Aún no tienes la app? Instala ALOLINK y vuelve a tocar este enlace.','アプリがない場合は、先にALOLINKを入れてからこのリンクをもう一度押してください。'],
+ios:['지금은 안드로이드 폰에서만 들어올 수 있어요. 아이폰 앱은 준비하고 있어요.','For now you can join only on Android. The iPhone app is on its way.','Por ahora solo se puede entrar desde Android. La app para iPhone está en camino.','今はAndroidだけ参加できます。iPhoneアプリは準備中です。'],
+pc:['안드로이드 폰에서 이 링크를 눌러 주세요.','Please open this link on an Android phone.','Abre este enlace en un teléfono Android.','Androidの電話でこのリンクを開いてください。'],
+bad:['링크가 잘렸어요','The link was cut off','El enlace está cortado','リンクが途中で切れています'],bads:['받은 링크를 끝까지 다시 복사해 주세요.','Copy the whole link again.','Copia de nuevo el enlace completo.','受け取ったリンクを最後までコピーし直してください。']};
+const LG=(()=>{const q=new URLSearchParams(location.search).get('l')||(navigator.language||'en').slice(0,2);return ['ko','en','es','ja'].includes(q)?q:'en'})();document.documentElement.lang=LG;
+const t=(k,...a)=>{let s=(W[k]||[k])[{ko:0,en:1,es:2,ja:3}[LG]]||W[k][1];a.forEach((v,i)=>s=s.replace('{'+i+'}',v));return s};
+document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t(e.dataset.t));document.querySelectorAll('[data-p]').forEach(e=>e.placeholder=t(e.dataset.p));
+const $=s=>document.querySelector(s),esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const b64=s=>{s=s.replace(/-/g,'+').replace(/_/g,'/');while(s.length%4)s+='=';return Uint8Array.from(atob(s),c=>c.charCodeAt(0))};
+const CODE=location.hash.slice(1),PT=CODE.split('.'),GID=PT[1]||'',KEYS=PT[2]||'',OKC=/^ALO1$/.test(PT[0])&&/^[a-z2-7]{20}$/.test(GID)&&KEYS.length>=40;let NAME='';try{NAME=new TextDecoder().decode(b64(PT[3]||''))}catch(e){}
+const AND=/Android/i.test(navigator.userAgent),IOS=/iPhone|iPad|iPod/i.test(navigator.userAgent);
+const openApp=w=>{location.href='intent://'+w+'/'+CODE+'#Intent;scheme=alolink;package=kr.co.alolink.app;end'};
+if(!OKC){$('#h').textContent=t('bad');$('#s').textContent=t('bads');['#o','#c','#g'].forEach(x=>$(x).classList.add('hide'))}
+else{$('#h').textContent=NAME?t('h',NAME):t('hn');$('#s').textContent=t('s');$('#g').textContent=t(IOS?'ios':AND?'g':'pc');if(!AND)$('#o').classList.add('hide');
+$('#o').onclick=()=>openApp('j');$('#c').onclick=async()=>{try{await navigator.clipboard.writeText(CODE);$('#c').textContent=t('copied')}catch(e){prompt('',CODE)}}}
+</script></body></html>
