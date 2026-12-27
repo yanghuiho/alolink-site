@@ -14,7 +14,7 @@ table{border-collapse:collapse;width:100%;font-size:14.5px;margin:6px 0}td,th{bo
 <div class="card"><b>한눈에 보기</b><ul>
 <li>회원가입이 없고 광고가 없습니다. 이름 대신 별명을 써도 됩니다.</li>
 <li>가족에게 보이는 내 위치·상태·다닌 길은 <b>그룹 열쇠로 잠가서</b> 서버를 거칩니다. 회사는 그 내용을 열어 볼 수 없습니다.</li>
-<li>가족 전화번호, 구조 카드, 운전 기록 판단, 앱 오류 기록은 <b>내 폰 안에만</b> 있습니다.</li>
+<li>가족 전화번호, 구조 카드, 운전 기록 판단, 앱 오류 기록은 <b>내 폰 안에만</b> 있습니다. 구글 백업을 켜면 일부를 내 구글 드라이브에 저장합니다.</li>
 <li>과속·기차 구분, 가까운 대피소, 재난 경보 고르기는 모두 폰 안에서 계산합니다. 이 때문에 위치를 서버로 보내지 않습니다.</li>
 </ul></div>
 
@@ -35,6 +35,8 @@ table{border-collapse:collapse;width:100%;font-size:14.5px;margin:6px 0}td,th{bo
 <tr><td>가족 전화번호(연락처에서 고른 것만), 구조 카드(지병·알레르기 등), 운전·이동 기록, 앱 멈춤 기록</td><td>전화 걸기, 구조 때 보여 주기, 내 기록 보기, 자동 점검</td><td>이용자의 폰 안. 운전·이동 기록 7일</td></tr>
 </table>
 <p>회사는 카드·결제 정보, 전화번호, 이름을 서버에 받지 않습니다. 블루투스로는 무작위 번호만 내보냅니다.</p>
+<p><b>구글 계정 백업(직접 켠 경우에만):</b> 내 이름·사진, 그룹에 다시 들어가는 열쇠, 그룹과 장소, 설정, 지난 7일 이동 기록, 활동 기록을 이용자 본인 구글 드라이브의 앱 전용 칸에 저장합니다. 회사 서버에는 저장하지 않으며, 앱은 드라이브의 다른 파일을 볼 수 없습니다. 전화번호와 구조 카드는 저장하지 않습니다. 앱의 설정에서 언제든 끄고 저장된 백업을 지울 수 있습니다. 구글에서 받은 정보는 백업과 되살리기에만 쓰고, 다른 곳에 넘기거나 광고에 쓰지 않습니다.</p>
+<p><b>잃어버린 폰:</b> 새 폰에서 되살리면서 ‘잃어버렸어요’를 고르면, 옛 폰의 위치를 잠근 채 서버에 두어 그룹 사람만 볼 수 있습니다. 마지막 위치를 받은 때부터 7일 뒤에는 보이지 않으며, 찾았다고 누르거나 그룹에서 나가면 지웁니다.</p>
 
 <h2>2. 위치정보</h2>
 <ul>
@@ -94,7 +96,7 @@ table{border-collapse:collapse;width:100%;font-size:14.5px;margin:6px 0}td,th{bo
 <div class="card"><b>At a glance</b><ul>
 <li>No sign-up and no ads. You can use a nickname instead of your name.</li>
 <li>Your location, status and daily path shown to your group pass through our server <b>locked with your group’s key</b>. We cannot open them.</li>
-<li>Family phone numbers, your rescue card, driving analysis and app error logs stay <b>on your phone only</b>.</li>
+<li>Family phone numbers, your rescue card, driving analysis and app error logs stay <b>on your phone only</b>. If you turn on Google backup, some of your data is saved in your own Google Drive.</li>
 <li>Speeding and train detection, nearest shelters and disaster-alert matching are all computed on your phone, so your location is not sent to our server for them.</li>
 </ul></div>
 
@@ -115,6 +117,8 @@ table{border-collapse:collapse;width:100%;font-size:14.5px;margin:6px 0}td,th{bo
 <tr><td>Family phone numbers (only those you pick from contacts), rescue card (conditions, allergies…), driving and movement history, app crash log</td><td>Calling, showing rescuers, viewing your own history, self-check</td><td>On your phone only. Movement history 7 days</td></tr>
 </table>
 <p>Our server never receives card or payment details, phone numbers or names. Bluetooth broadcasts only a random ID.</p>
+<p><b>Google account backup (only if you turn it on):</b> your name and photo, the keys to rejoin your groups, groups and places, settings, 7 days of movement history and activity records are saved in an app-only area of your own Google Drive. They are not stored on our server, and the app cannot see your other Drive files. Phone numbers and your rescue card are not saved. You can turn it off and delete the saved backup in Settings at any time. Information received from Google is used only for backup and restore, and is never passed to others or used for ads.</p>
+<p><b>Lost phone:</b> if you choose “I lost it” while restoring on a new phone, the old phone's location is kept locked on our server so that only your group can see it. It is no longer shown 7 days after the last location received, and is deleted when you mark it as found or leave the group.</p>
 
 <h2>2. Location information</h2>
 <ul>
@@ -171,7 +175,7 @@ table{border-collapse:collapse;width:100%;font-size:14.5px;margin:6px 0}td,th{bo
 <div class="card"><b>En resumen</b><ul>
 <li>Sin registro y sin anuncios. Puedes usar un apodo en lugar de tu nombre.</li>
 <li>Tu ubicación, tu estado y tu recorrido del día que ve tu grupo pasan por nuestro servidor <b>cerrados con la clave de tu grupo</b>. Nosotros no podemos abrirlos.</li>
-<li>Los números de teléfono de tu familia, tu tarjeta de rescate, el análisis de conducción y los registros de errores de la app se quedan <b>solo en tu teléfono</b>.</li>
+<li>Los números de teléfono de tu familia, tu tarjeta de rescate, el análisis de conducción y los registros de errores de la app se quedan <b>solo en tu teléfono</b>. Si activas la copia en Google, parte de tus datos se guarda en tu propio Google Drive.</li>
 <li>El exceso de velocidad, la detección de trenes, los refugios más cercanos y la comprobación de alertas de desastre se calculan en tu teléfono, así que tu ubicación no se envía a nuestro servidor para ello.</li>
 </ul></div>
 
@@ -192,6 +196,8 @@ table{border-collapse:collapse;width:100%;font-size:14.5px;margin:6px 0}td,th{bo
 <tr><td>Números de teléfono de la familia (solo los que eliges de tus contactos), tarjeta de rescate (enfermedades, alergias…), historial de conducción y movimiento, registro de fallos de la app</td><td>Llamar, mostrar a los equipos de rescate, ver tu propio historial, autocomprobación</td><td>Solo en tu teléfono. Historial de movimiento 7 días</td></tr>
 </table>
 <p>Nuestro servidor nunca recibe datos de tarjetas o pagos, números de teléfono ni nombres. El Bluetooth solo emite un ID aleatorio.</p>
+<p><b>Copia en tu cuenta de Google (solo si la activas):</b> tu nombre y foto, las claves para volver a tus grupos, grupos y lugares, ajustes, 7 días de recorridos y tus actividades se guardan en un área de tu propio Google Drive exclusiva de la app. No se guardan en nuestro servidor y la app no puede ver tus otros archivos de Drive. No se guardan los teléfonos ni la tarjeta de rescate. Puedes desactivarla y borrar la copia en Ajustes cuando quieras. La información recibida de Google solo se usa para copiar y recuperar; no se cede ni se usa para publicidad.</p>
+<p><b>Móvil perdido:</b> si eliges «Lo perdí» al recuperar en un móvil nuevo, la ubicación del anterior se guarda cifrada en nuestro servidor y solo la ve tu grupo. Deja de mostrarse 7 días después de la última ubicación recibida y se borra al marcarlo como encontrado o al salir del grupo.</p>
 
 <h2>2. Información de ubicación</h2>
 <ul>
@@ -248,7 +254,7 @@ table{border-collapse:collapse;width:100%;font-size:14.5px;margin:6px 0}td,th{bo
 <div class="card"><b>ひと目でわかるポイント</b><ul>
 <li>会員登録も広告もありません。本名の代わりにニックネームを使えます。</li>
 <li>グループに見せる位置・状態・今日の移動経路は、<b>グループの鍵でかけたまま</b>当社のサーバーを通ります。当社は中身を開けません。</li>
-<li>家族の電話番号、救助カード、運転の分析、アプリのエラー記録は<b>あなたのスマホの中だけ</b>に保存されます。</li>
+<li>家族の電話番号、救助カード、運転の分析、アプリのエラー記録は<b>あなたのスマホの中だけ</b>に保存されます。Googleバックアップをオンにすると、一部を自分のGoogleドライブに保存します。</li>
 <li>速度超過・列車の判定、近くの避難所探し、災害警報が今いる場所に当たるかどうかは、すべてスマホの中で計算するため、そのために位置をサーバーへ送ることはありません。</li>
 </ul></div>
 
@@ -269,6 +275,8 @@ table{border-collapse:collapse;width:100%;font-size:14.5px;margin:6px 0}td,th{bo
 <tr><td>家族の電話番号（連絡先から選んだものだけ）、救助カード（持病・アレルギーなど）、運転・移動の記録、アプリのクラッシュ記録</td><td>電話をかける、救助隊に見せる、自分の記録を見る、自己点検</td><td>スマホの中だけ。移動の記録は7日</td></tr>
 </table>
 <p>当社サーバーはカード・決済情報、電話番号、名前を一切受け取りません。Bluetoothで送るのはランダムIDだけです。</p>
+<p><b>Googleアカウントへのバックアップ（自分でオンにした場合のみ）：</b>名前と写真、グループに戻るための鍵、グループと場所、設定、7日間の移動記録、活動記録を、ご自身のGoogleドライブのアプリ専用領域に保存します。当社サーバーには保存せず、アプリはドライブのほかのファイルを見られません。電話番号と救助カードは保存しません。設定からいつでもオフにし、保存済みのバックアップを消せます。Googleから受け取った情報はバックアップと復元にだけ使い、他者への提供や広告には使いません。</p>
+<p><b>なくしたスマホ：</b>新しいスマホで元に戻すときに「なくしました」を選ぶと、前のスマホの位置をロックしたままサーバーに置き、グループの人だけが見られます。最後の位置を受け取ってから7日後に表示されなくなり、見つかったと押すかグループを抜けると削除します。</p>
 
 <h2>2. 位置情報</h2>
 <ul>
