@@ -13,21 +13,21 @@ KO = """
 <h2>1. 처리하는 정보와 목적</h2>
 <table>
 <tr><th>정보</th><th>목적</th><th>어디에 · 얼마나</th></tr>
-<tr><td>별명, 위치, 배터리, 이동 모습(걷기·차 등), 안부 상태와 재난 때 직접 고른 필요한 것(다쳤어요·물·음식·약 등), 장소 도착·떠남, 오늘 다닌 길, 운전 요약</td><td>그룹 사람끼리 위치·안부 보기</td><td>그룹 열쇠로 잠근 채 회사 서버(Cloudflare). 다닌 길 7일, 그룹을 30일 안 쓰면 지움</td></tr>
+<tr><td>별명, 위치, 배터리, 이동 모습(걷기·차 등), 안부 상태와 재난 때 직접 고른 필요한 것(다쳤어요·물·음식·약 등), 장소 도착·떠남, 오늘 다닌 길, 운전 요약</td><td>그룹 사람끼리 위치·안부 보기</td><td>그룹 열쇠로 잠근 채 회사 서버(Cloudflare). 다닌 길 30일, 그룹을 30일 안 쓰면 지움</td></tr>
 <tr><td>빠른 답(괜찮아?·괜찮아요·가는 중·전화해 줘 등), 폰 찾기 신호(찾는 사람의 위치 포함)</td><td>그룹 사람끼리 짧은 신호 주고받기</td><td>그룹 열쇠로 잠근 채 서버, 7일</td></tr>
 <tr><td>위치 보여 주기 링크의 위치</td><td>링크를 받은 사람이 내 위치 보기</td><td>링크 안 열쇠로 잠근 채 서버, 최대 24시간 또는 직접 끌 때까지</td></tr>
 <tr><td>약속의 장소·시간·별명·위치</td><td>약속 사람끼리 어디쯤인지 보기</td><td>잠근 채 서버. 위치는 약속 1시간 전부터 2시간 뒤까지, ‘출발했어요’를 누른 사람만 보임. 끝나면 모두 지움. 웹으로 들어온 사람은 페이지를 연 동안만</td></tr>
-<tr><td>위치가 멈춘 까닭(위치 꺼짐·권한 꺼짐·폰 꺼짐·인터넷 끊김)과 그 시각</td><td>가족이 왜 위치가 안 보이는지 알기</td><td>그룹 열쇠로 잠근 채 서버, 7일. 충격 센서 값과 하루 성적표는 폰 안에만</td></tr>
+<tr><td>위치가 멈춘 까닭(위치 꺼짐·권한 꺼짐·폰 꺼짐·인터넷 끊김)과 그 시각</td><td>가족이 왜 위치가 안 보이는지 알기</td><td>그룹 열쇠로 잠근 채 서버, 30일. 충격 센서 값과 하루 성적표는 폰 안에만</td></tr>
 <tr><td>직접 고른 프로필 사진(작게 줄인 한 장)·그림·글자</td><td>지도와 목록에서 나를 알아보기</td><td>그룹 열쇠로 잠근 채 서버. 바꾸거나 그룹에서 나가면 지움. 다른 사람의 이름·사진을 내가 바꾼 것은 내 폰 안에만</td></tr>
 <tr><td>조용한 SOS를 보낼 때의 위치, 직접 적은 내 모습, 위치 링크</td><td>말할 수 없을 때 가족에게 도움을 요청하고, 가족이 대신 신고하기</td><td>그룹 열쇠로 잠근 채 서버. 링크는 끄거나 6시간이 지나면 닫힘. 끄는 번호는 폰 안에만</td></tr>
 <tr><td>그룹 안 역할(관리자·가족·손님)과 손님 기간, 들어오기를 기다리는 사람의 별명</td><td>초대 확인, 권한 지키기, 내보내기</td><td>역할은 무작위 번호로 서버에, 별명은 잠근 채. 나가면 지우고, 기다리는 신청은 7일 뒤 지움</td></tr>
 <tr><td>재난 소식을 받을 지역(한국은 시·도, 그 밖은 약 500km 칸)</td><td>큰 재난 때 폰을 먼저 깨우기</td><td>Google Firebase의 알림 구독. 회사 서버에는 남지 않음</td></tr>
 <tr><td>블루투스 스치기 흔적: 무작위 번호, 들은 곳(약 10m로 줄임), 시각, 배터리</td><td>통신이 끊긴 가족의 마지막 흔적을 근처 알로링크 폰이 전하기</td><td>서버, 72시간. 그 무작위 번호가 속한 그룹 사람에게만 보임</td></tr>
 <tr><td>알림 번호(푸시 토큰)</td><td>가족 소식이 왔을 때 폰 깨우기</td><td>서버 → Google Firebase. 그룹에서 나가면 지움</td></tr>
-<tr><td>가족 전화번호(연락처에서 고른 것만), 구조 카드(지병·알레르기 등), 운전·이동 기록, 앱 멈춤 기록</td><td>전화 걸기, 구조 때 보여 주기, 내 기록 보기, 자동 점검</td><td>이용자의 폰 안. 운전·이동 기록 7일</td></tr>
+<tr><td>가족 전화번호(연락처에서 고른 것만), 구조 카드(지병·알레르기 등), 운전·이동 기록, 앱 멈춤 기록</td><td>전화 걸기, 구조 때 보여 주기, 내 기록 보기, 자동 점검</td><td>이용자의 폰 안. 운전·이동 기록 30일</td></tr>
 </table>
 <p>회사는 카드·결제 정보, 전화번호, 이름을 서버에 받지 않습니다. 블루투스로는 무작위 번호만 내보냅니다.</p>
-<p><b>구글 계정 백업(직접 켠 경우에만):</b> 내 이름·사진, 그룹에 다시 들어가는 열쇠, 그룹과 장소, 설정, 지난 7일 이동 기록, 활동 기록, 가족 전화번호, 구조 카드(지병·알레르기 등 직접 적은 건강 정보)를 이용자 본인 구글 드라이브의 앱 전용 칸에 저장합니다. 회사 서버에는 저장하지 않으며, 앱은 드라이브의 다른 파일을 볼 수 없습니다. 앱의 설정에서 언제든 끄고 저장된 백업을 지울 수 있습니다. 구글에서 받은 정보는 백업과 되살리기에만 쓰고, 다른 곳에 넘기거나 광고에 쓰지 않습니다.</p>
+<p><b>구글 계정 백업(직접 켠 경우에만):</b> 내 이름·사진, 그룹에 다시 들어가는 열쇠, 그룹과 장소, 설정, 지난 30일 이동 기록, 활동 기록, 가족 전화번호, 구조 카드(지병·알레르기 등 직접 적은 건강 정보)를 이용자 본인 구글 드라이브의 앱 전용 칸에 저장합니다. 회사 서버에는 저장하지 않으며, 앱은 드라이브의 다른 파일을 볼 수 없습니다. 앱의 설정에서 언제든 끄고 저장된 백업을 지울 수 있습니다. 구글에서 받은 정보는 백업과 되살리기에만 쓰고, 다른 곳에 넘기거나 광고에 쓰지 않습니다.</p>
 <p><b>잃어버린 폰:</b> 새 폰에서 되살리면서 ‘잃어버렸어요’를 고르면, 옛 폰의 위치를 잠근 채 서버에 두어 그룹 사람만 볼 수 있습니다. 마지막 위치를 받은 때부터 7일 뒤에는 보이지 않으며, 찾았다고 누르거나 그룹에서 나가면 지웁니다.</p>
 
 <h2>2. 위치정보</h2>
@@ -97,21 +97,21 @@ EN = """
 <h2>1. What we process and why</h2>
 <table>
 <tr><th>Information</th><th>Purpose</th><th>Where · how long</th></tr>
-<tr><td>Nickname, location, battery, movement (walking, driving…), check-in status and the needs you choose in a disaster (injured, water, food, medicine…), place arrivals and departures, today’s path, driving summary</td><td>Letting group members see each other</td><td>Our server (Cloudflare), locked with the group key. Paths 7 days; a group unused for 30 days is deleted</td></tr>
+<tr><td>Nickname, location, battery, movement (walking, driving…), check-in status and the needs you choose in a disaster (injured, water, food, medicine…), place arrivals and departures, today’s path, driving summary</td><td>Letting group members see each other</td><td>Our server (Cloudflare), locked with the group key. Paths 30 days; a group unused for 30 days is deleted</td></tr>
 <tr><td>Quick replies (Are you OK? · I’m OK · On my way · Call me…), find-my-phone signals (including the finder’s location)</td><td>Short signals between group members</td><td>Server, locked, 7 days</td></tr>
 <tr><td>Location in a “show my location” link</td><td>Letting the link’s recipient see you</td><td>Server, locked with the key inside the link, up to 24 hours or until you stop it</td></tr>
 <tr><td>Meetup place, time, nicknames and locations</td><td>Seeing where everyone is on the way to a meetup</td><td>Server, locked. Locations are visible only from 1 hour before to 2 hours after, and only for people who tapped “On my way”. Everything is deleted when it ends. Web guests share only while the page is open</td></tr>
-<tr><td>Why location stopped (location off, permission off, phone off, no internet) and when</td><td>Letting family know why you are not visible</td><td>Server, locked with the group key, 7 days. Impact sensor values and the daily report stay on your phone</td></tr>
+<tr><td>Why location stopped (location off, permission off, phone off, no internet) and when</td><td>Letting family know why you are not visible</td><td>Server, locked with the group key, 30 days. Impact sensor values and the daily report stay on your phone</td></tr>
 <tr><td>Profile photo you choose (one small image), emoji or letters</td><td>Recognizing you on the map and in lists</td><td>Server, locked with the group key. Deleted when you change it or leave the group. Names and photos you set for others stay on your phone</td></tr>
 <tr><td>Location during a Silent SOS, the description you wrote, and a location link</td><td>Asking family for help when you cannot speak, so they can report for you</td><td>Server, locked with the group key. The link closes when you stop it or after 6 hours. Your stop code stays on your phone</td></tr>
 <tr><td>Role in a group (admin, member, guest), guest period, nickname of people waiting to join</td><td>Approving invites, enforcing permissions, removing people</td><td>Roles are kept on the server under a random ID; nicknames are locked. Deleted when you leave; pending requests are deleted after 7 days</td></tr>
 <tr><td>Region for disaster alerts (province in Korea, a cell of about 500 km elsewhere)</td><td>Waking your phone first in a major disaster</td><td>Google Firebase topic subscription. Not stored on our server</td></tr>
 <tr><td>Bluetooth pass-by traces: random ID, where it was heard (rounded to about 10 m), time, battery</td><td>Letting nearby ALOLINK phones carry a family member’s last trace when their network is down</td><td>Server, 72 hours. Visible only to the group that random ID belongs to</td></tr>
 <tr><td>Notification token</td><td>Waking your phone when family news arrives</td><td>Server → Google Firebase. Deleted when you leave the group</td></tr>
-<tr><td>Family phone numbers (only those you pick from contacts), rescue card (conditions, allergies…), driving and movement history, app crash log</td><td>Calling, showing rescuers, viewing your own history, self-check</td><td>On your phone only. Movement history 7 days</td></tr>
+<tr><td>Family phone numbers (only those you pick from contacts), rescue card (conditions, allergies…), driving and movement history, app crash log</td><td>Calling, showing rescuers, viewing your own history, self-check</td><td>On your phone only. Movement history 30 days</td></tr>
 </table>
 <p>Our server never receives card or payment details, phone numbers or names. Bluetooth broadcasts only a random ID.</p>
-<p><b>Google account backup (only if you turn it on):</b> your name and photo, the keys to rejoin your groups, groups and places, settings, 7 days of movement history, activity records, family phone numbers and your rescue card (health details you entered) are saved in an app-only area of your own Google Drive. They are not stored on our server, and the app cannot see your other Drive files. You can turn it off and delete the saved backup in Settings at any time. Information received from Google is used only for backup and restore, and is never passed to others or used for ads.</p>
+<p><b>Google account backup (only if you turn it on):</b> your name and photo, the keys to rejoin your groups, groups and places, settings, 30 days of movement history, activity records, family phone numbers and your rescue card (health details you entered) are saved in an app-only area of your own Google Drive. They are not stored on our server, and the app cannot see your other Drive files. You can turn it off and delete the saved backup in Settings at any time. Information received from Google is used only for backup and restore, and is never passed to others or used for ads.</p>
 <p><b>Lost phone:</b> if you choose “I lost it” while restoring on a new phone, the old phone's location is kept locked on our server so that only your group can see it. It is no longer shown 7 days after the last location received, and is deleted when you mark it as found or leave the group.</p>
 
 <h2>2. Location information</h2>
@@ -179,21 +179,21 @@ ES = """
 <h2>1. Qué tratamos y para qué</h2>
 <table>
 <tr><th>Información</th><th>Finalidad</th><th>Dónde · cuánto tiempo</th></tr>
-<tr><td>Apodo, ubicación, batería, movimiento (a pie, en coche…), estado del “estoy bien” y lo que indiques necesitar en un desastre (herido, agua, comida, medicinas…), llegadas y salidas de lugares, recorrido de hoy, resumen de conducción</td><td>Que los miembros del grupo se vean entre sí</td><td>Nuestro servidor (Cloudflare), cerrado con la clave del grupo. Recorridos 7 días; un grupo sin usar durante 30 días se borra</td></tr>
+<tr><td>Apodo, ubicación, batería, movimiento (a pie, en coche…), estado del “estoy bien” y lo que indiques necesitar en un desastre (herido, agua, comida, medicinas…), llegadas y salidas de lugares, recorrido de hoy, resumen de conducción</td><td>Que los miembros del grupo se vean entre sí</td><td>Nuestro servidor (Cloudflare), cerrado con la clave del grupo. Recorridos 30 días; un grupo sin usar durante 30 días se borra</td></tr>
 <tr><td>Respuestas rápidas (¿Estás bien? · Estoy bien · Voy de camino · Llámame…), señales de buscar el teléfono (incluida la ubicación de quien busca)</td><td>Señales breves entre miembros del grupo</td><td>Servidor, cerrado, 7 días</td></tr>
 <tr><td>Ubicación en un enlace de “mostrar mi ubicación”</td><td>Que quien recibe el enlace pueda verte</td><td>Servidor, cerrado con la clave incluida en el enlace, hasta 24 horas o hasta que lo detengas</td></tr>
 <tr><td>Lugar, hora, apodos y ubicaciones de un encuentro</td><td>Ver por dónde va cada uno</td><td>Servidor, cerrado. Las ubicaciones se ven solo desde 1 hora antes hasta 2 horas después, y solo de quienes tocaron «Ya salí». Todo se borra al terminar. Los invitados web solo comparten mientras la página está abierta</td></tr>
-<tr><td>Por qué se detuvo la ubicación (ubicación o permiso desactivado, teléfono apagado, sin internet) y cuándo</td><td>Que la familia sepa por qué no te ve</td><td>Servidor, cifrado con la clave del grupo, 7 días. Los datos del sensor de impacto y el informe del día quedan en tu teléfono</td></tr>
+<tr><td>Por qué se detuvo la ubicación (ubicación o permiso desactivado, teléfono apagado, sin internet) y cuándo</td><td>Que la familia sepa por qué no te ve</td><td>Servidor, cifrado con la clave del grupo, 30 días. Los datos del sensor de impacto y el informe del día quedan en tu teléfono</td></tr>
 <tr><td>Foto de perfil que eliges (una imagen pequeña), emoji o letras</td><td>Reconocerte en el mapa y en las listas</td><td>Servidor, cifrada con la clave del grupo. Se borra al cambiarla o al salir del grupo. Los nombres y fotos que pones a otros quedan en tu teléfono</td></tr>
 <tr><td>Ubicación durante un SOS silencioso, la descripción que escribiste y un enlace de ubicación</td><td>Pedir ayuda a la familia cuando no puedes hablar, para que avise por ti</td><td>Servidor, cifrado con la clave del grupo. El enlace se cierra al apagarlo o tras 6 horas. Tu código queda en tu teléfono</td></tr>
 <tr><td>Rol en el grupo (administrador, miembro, invitado), plazo de los invitados y apodo de quien espera entrar</td><td>Aprobar invitaciones, aplicar permisos y quitar personas</td><td>Los roles se guardan en el servidor con un ID aleatorio; los apodos, cerrados. Se borran al salir; las solicitudes pendientes, a los 7 días</td></tr>
 <tr><td>Región para alertas de desastre (provincia en Corea, una celda de unos 500 km en el resto)</td><td>Activar tu teléfono primero en un gran desastre</td><td>Suscripción a un tema de Google Firebase. No se guarda en nuestro servidor</td></tr>
 <tr><td>Rastros de cruce por Bluetooth: ID aleatorio, dónde se captó (redondeado a unos 10 m), hora, batería</td><td>Que los teléfonos ALOLINK cercanos lleven el último rastro de un familiar cuando su red no funciona</td><td>Servidor, 72 horas. Solo lo ve el grupo al que pertenece ese ID aleatorio</td></tr>
 <tr><td>Token de notificaciones</td><td>Activar tu teléfono cuando llegan noticias de la familia</td><td>Servidor → Google Firebase. Se borra al salir del grupo</td></tr>
-<tr><td>Números de teléfono de la familia (solo los que eliges de tus contactos), tarjeta de rescate (enfermedades, alergias…), historial de conducción y movimiento, registro de fallos de la app</td><td>Llamar, mostrar a los equipos de rescate, ver tu propio historial, autocomprobación</td><td>Solo en tu teléfono. Historial de movimiento 7 días</td></tr>
+<tr><td>Números de teléfono de la familia (solo los que eliges de tus contactos), tarjeta de rescate (enfermedades, alergias…), historial de conducción y movimiento, registro de fallos de la app</td><td>Llamar, mostrar a los equipos de rescate, ver tu propio historial, autocomprobación</td><td>Solo en tu teléfono. Historial de movimiento 30 días</td></tr>
 </table>
 <p>Nuestro servidor nunca recibe datos de tarjetas o pagos, números de teléfono ni nombres. El Bluetooth solo emite un ID aleatorio.</p>
-<p><b>Copia en tu cuenta de Google (solo si la activas):</b> tu nombre y foto, las claves para volver a tus grupos, grupos y lugares, ajustes, 7 días de recorridos, tus actividades, los teléfonos de la familia y tu tarjeta de rescate (datos de salud que escribiste) se guardan en un área de tu propio Google Drive exclusiva de la app. No se guardan en nuestro servidor y la app no puede ver tus otros archivos de Drive. Puedes desactivarla y borrar la copia en Ajustes cuando quieras. La información recibida de Google solo se usa para copiar y recuperar; no se cede ni se usa para publicidad.</p>
+<p><b>Copia en tu cuenta de Google (solo si la activas):</b> tu nombre y foto, las claves para volver a tus grupos, grupos y lugares, ajustes, 30 días de recorridos, tus actividades, los teléfonos de la familia y tu tarjeta de rescate (datos de salud que escribiste) se guardan en un área de tu propio Google Drive exclusiva de la app. No se guardan en nuestro servidor y la app no puede ver tus otros archivos de Drive. Puedes desactivarla y borrar la copia en Ajustes cuando quieras. La información recibida de Google solo se usa para copiar y recuperar; no se cede ni se usa para publicidad.</p>
 <p><b>Móvil perdido:</b> si eliges «Lo perdí» al recuperar en un móvil nuevo, la ubicación del anterior se guarda cifrada en nuestro servidor y solo la ve tu grupo. Deja de mostrarse 7 días después de la última ubicación recibida y se borra al marcarlo como encontrado o al salir del grupo.</p>
 
 <h2>2. Información de ubicación</h2>
@@ -260,21 +260,21 @@ JA = """
 <h2>1. 扱う情報と目的</h2>
 <table>
 <tr><th>情報</th><th>目的</th><th>保存先・期間</th></tr>
-<tr><td>ニックネーム、位置、バッテリー、移動の様子（徒歩・運転など）、安否の状態と、災害時に自分で選んだ必要なもの（けが・水・食べ物・薬など）、場所への到着・出発、今日の経路、運転のまとめ</td><td>グループのメンバー同士で見られるようにするため</td><td>当社サーバー（Cloudflare）、グループの鍵でかけて保存。経路は7日、30日使われないグループは削除</td></tr>
+<tr><td>ニックネーム、位置、バッテリー、移動の様子（徒歩・運転など）、安否の状態と、災害時に自分で選んだ必要なもの（けが・水・食べ物・薬など）、場所への到着・出発、今日の経路、運転のまとめ</td><td>グループのメンバー同士で見られるようにするため</td><td>当社サーバー（Cloudflare）、グループの鍵でかけて保存。経路は30日、30日使われないグループは削除</td></tr>
 <tr><td>クイック返信（大丈夫？・大丈夫です・向かっています・電話してなど）、スマホを探す合図（探す人の位置を含む）</td><td>グループのメンバー間の短い合図</td><td>サーバー、鍵付き、7日</td></tr>
 <tr><td>「位置を見せる」リンクの位置</td><td>リンクを受け取った人があなたを見られるようにするため</td><td>サーバー、リンク内の鍵でかけて保存、最長24時間またはあなたが止めるまで</td></tr>
 <tr><td>約束の場所・時間・ニックネーム・位置</td><td>約束に向かう人どうしが今どこかを見るため</td><td>サーバー、鍵付き。位置は1時間前から2時間後まで、「出発しました」を押した人だけ表示。終わるとすべて削除。Webの参加者はページを開いている間だけ共有</td></tr>
-<tr><td>位置が止まった理由（位置情報オフ・許可オフ・電源オフ・ネット切断）とその時刻</td><td>なぜ位置が見えないかを家族が知るため</td><td>グループの鍵でロックしてサーバーに7日。衝撃センサーの値と1日のレポートはスマホの中だけ</td></tr>
+<tr><td>位置が止まった理由（位置情報オフ・許可オフ・電源オフ・ネット切断）とその時刻</td><td>なぜ位置が見えないかを家族が知るため</td><td>グループの鍵でロックしてサーバーに30日。衝撃センサーの値と1日のレポートはスマホの中だけ</td></tr>
 <tr><td>自分で選んだプロフィール写真（小さくした1枚）・絵文字・文字</td><td>地図や一覧で見分けるため</td><td>グループの鍵でロックしてサーバーに保存。変更またはグループを抜けると削除。他の人に付けた名前・写真は自分のスマホの中だけ</td></tr>
 <tr><td>サイレントSOS中の位置、自分で書いた特徴、位置リンク</td><td>話せない時に家族へ助けを求め、家族が代わりに通報できるようにするため</td><td>グループの鍵でロックしてサーバーに保存。リンクは止めるか6時間で閉じる。止める番号はスマホの中だけ</td></tr>
 <tr><td>グループでの役割（管理者・メンバー・ゲスト）とゲストの期間、参加待ちの人のニックネーム</td><td>招待の承認、権限の管理、退出させるため</td><td>役割はランダムな番号でサーバーに、ニックネームは鍵付きで保存。抜けると削除、参加待ちは7日後に削除</td></tr>
 <tr><td>災害情報を受け取る地域（韓国は市・道、それ以外は約500kmの区画）</td><td>大きな災害のとき先にスマホを起こすため</td><td>Google Firebaseの通知購読。当社サーバーには残りません</td></tr>
 <tr><td>Bluetoothのすれ違い記録：ランダムID、受信した場所（約10mに丸める）、時刻、バッテリー</td><td>家族の通信が途切れたとき、近くのALOLINKスマホが最後の手がかりを運ぶため</td><td>サーバー、72時間。そのランダムIDが属するグループだけが見られます</td></tr>
 <tr><td>通知トークン</td><td>家族からの知らせが届いたときにスマホを起こすため</td><td>サーバー → Google Firebase。グループを抜けると削除</td></tr>
-<tr><td>家族の電話番号（連絡先から選んだものだけ）、救助カード（持病・アレルギーなど）、運転・移動の記録、アプリのクラッシュ記録</td><td>電話をかける、救助隊に見せる、自分の記録を見る、自己点検</td><td>スマホの中だけ。移動の記録は7日</td></tr>
+<tr><td>家族の電話番号（連絡先から選んだものだけ）、救助カード（持病・アレルギーなど）、運転・移動の記録、アプリのクラッシュ記録</td><td>電話をかける、救助隊に見せる、自分の記録を見る、自己点検</td><td>スマホの中だけ。移動の記録は30日</td></tr>
 </table>
 <p>当社サーバーはカード・決済情報、電話番号、名前を一切受け取りません。Bluetoothで送るのはランダムIDだけです。</p>
-<p><b>Googleアカウントへのバックアップ（自分でオンにした場合のみ）：</b>名前と写真、グループに戻るための鍵、グループと場所、設定、7日間の移動記録、活動記録、家族の電話番号、救助カード（ご自身で入力した健康情報）を、ご自身のGoogleドライブのアプリ専用領域に保存します。当社サーバーには保存せず、アプリはドライブのほかのファイルを見られません。設定からいつでもオフにし、保存済みのバックアップを消せます。Googleから受け取った情報はバックアップと復元にだけ使い、他者への提供や広告には使いません。</p>
+<p><b>Googleアカウントへのバックアップ（自分でオンにした場合のみ）：</b>名前と写真、グループに戻るための鍵、グループと場所、設定、30日間の移動記録、活動記録、家族の電話番号、救助カード（ご自身で入力した健康情報）を、ご自身のGoogleドライブのアプリ専用領域に保存します。当社サーバーには保存せず、アプリはドライブのほかのファイルを見られません。設定からいつでもオフにし、保存済みのバックアップを消せます。Googleから受け取った情報はバックアップと復元にだけ使い、他者への提供や広告には使いません。</p>
 <p><b>なくしたスマホ：</b>新しいスマホで元に戻すときに「なくしました」を選ぶと、前のスマホの位置をロックしたままサーバーに置き、グループの人だけが見られます。最後の位置を受け取ってから7日後に表示されなくなり、見つかったと押すかグループを抜けると削除します。</p>
 
 <h2>2. 位置情報</h2>
