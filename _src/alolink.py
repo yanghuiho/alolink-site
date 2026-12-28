@@ -33,6 +33,8 @@ KO = """
 <h2>2. 위치정보</h2>
 <ul>
 <li>위치는 그룹에 들어 있고 ‘위치 보여 주기’를 켰을 때만 그룹 사람에게 보입니다. 언제든 가리거나 동네 정도로만 보이게 할 수 있습니다.</li>
+<li>하루 안부: 가족이 부탁하고 이용자가 동의한 때에만 켜집니다. 폰은 잠금을 풀었는지, 통화 중인지, 걷거나 움직였는지를 폰 안에서만 보고, 부탁한 사람에게 “평소와 비슷한 패턴이에요” 또는 “안부해 보세요”만 잠근 채 보냅니다. 통화 상대와 내용, 본 화면, 있었던 곳은 이 알림에 들어가지 않습니다. 언제든 끌 수 있습니다.</li>
+<li>내릴 곳 찾기: 정류장이나 버스 번호를 찾을 때는 찾는 말과 시·군 이름만 서버로 보냅니다. 이용자의 위치는 보내지 않으며, 누가 찾았는지 적지 않습니다.</li>
 <li>과속은 폰에 받아 둔 국토교통부 표준노드링크 제한속도로, 기차·지하철은 폰에 받아 둔 철길·역 자료로 폰 안에서 판단합니다. 판단 결과는 가족에게 보이는 운전 요약에만 들어갑니다.</li>
 <li>폰 찾기를 누르면 찾는 사람의 지금 위치가 잠긴 신호에 담겨 그 폰으로 갑니다. 받은 폰은 30m 안일 때만 울리고, 그 위치를 저장하지 않습니다.</li>
 <li>재난 경보는 서버가 공공기관(행정안전부·기상청·USGS·GDACS)에서 받아 두고, 폰이 자기 위치에 해당하는지 스스로 고릅니다.</li>
@@ -117,6 +119,8 @@ EN = """
 <h2>2. Location information</h2>
 <ul>
 <li>Your location is visible to your group only while you are in a group with sharing turned on. You can hide it, or show only your neighborhood, at any time.</li>
+<li>Daily check-in: turned on only when a family member asks and you agree. Your phone looks, on the phone only, at whether it was unlocked, in a call, or moved, and sends the person who asked just “A day much like usual” or “Try checking in”, locked. Who you called, what you viewed and where you were are not part of this notice. You can turn it off anytime.</li>
+<li>Finding your stop: when you search for a stop or bus number, only the search words and the name of the city or county go to our server. Your location is not sent, and we do not record who searched.</li>
 <li>Speeding is judged on your phone against speed limits from Korea’s Ministry of Land, Infrastructure and Transport standard road network; trains and subways against rail and station data downloaded to your phone. Only the result goes into the driving summary your group sees.</li>
 <li>When someone uses find-my-phone, their current location travels inside the locked signal to your phone. Your phone rings only if they are within 30 m, and does not keep their location.</li>
 <li>Our server collects disaster alerts from public agencies (Korea’s Ministry of the Interior and Safety, Korea Meteorological Administration, USGS, GDACS); your phone decides on its own whether an alert covers where you are.</li>
@@ -199,6 +203,8 @@ ES = """
 <h2>2. Información de ubicación</h2>
 <ul>
 <li>Tu grupo solo ve tu ubicación mientras estás en un grupo con la opción de compartir activada. Puedes ocultarla, o mostrar solo tu barrio, en cualquier momento.</li>
+<li>Aviso diario: solo se activa si un familiar lo pide y tú aceptas. Tu teléfono comprueba, solo en el propio teléfono, si se desbloqueó, si hay una llamada o si te moviste, y envía a quien lo pidió, de forma cifrada, solo «Un día parecido a los habituales» o «Ponte en contacto». No incluye con quién hablaste, qué miraste ni dónde estuviste. Puedes desactivarlo cuando quieras.</li>
+<li>Buscar tu parada: al buscar una parada o un número de bus, solo se envían a nuestro servidor las palabras buscadas y el nombre de la ciudad o condado. No se envía tu ubicación ni se registra quién buscó.</li>
 <li>El exceso de velocidad se calcula en tu teléfono con los límites de la red vial estándar del Ministerio de Territorio, Infraestructura y Transporte de Corea; los trenes y el metro, con datos de vías y estaciones descargados en tu teléfono. Solo el resultado entra en el resumen de conducción que ve tu grupo.</li>
 <li>Cuando alguien usa buscar el teléfono, su ubicación actual viaja dentro de la señal cerrada hasta tu teléfono. Tu teléfono solo suena si esa persona está a menos de 30 m, y no guarda su ubicación.</li>
 <li>Nuestro servidor recoge alertas de desastre de organismos públicos (Ministerio del Interior y Seguridad de Corea, Administración Meteorológica de Corea, USGS, GDACS); tu teléfono decide por sí mismo si una alerta afecta al lugar donde estás.</li>
@@ -280,6 +286,8 @@ JA = """
 <h2>2. 位置情報</h2>
 <ul>
 <li>あなたの位置がグループに見えるのは、共有をオンにしたグループに入っている間だけです。いつでも隠したり、町名だけ見せたりできます。</li>
+<li>毎日の安否：家族がお願いし、ご本人が同意したときだけオンになります。ロックを解除したか、通話中か、歩いたり動いたりしたかをスマホの中だけで確認し、お願いした人に「いつもと同じような一日です」または「連絡してみてください」だけを鍵をかけて送ります。通話の相手や内容、見た画面、居場所は含まれません。いつでもオフにできます。</li>
+<li>降りる場所の検索：停留所やバス番号を検索するとき、検索した言葉と市・郡の名前だけをサーバーに送ります。位置は送らず、誰が検索したかも記録しません。</li>
 <li>速度超過は、韓国国土交通部の標準道路網の制限速度をもとにスマホの中で判定し、列車・地下鉄はスマホに入れた線路・駅のデータで判定します。グループが見る運転のまとめには結果だけが入ります。</li>
 <li>誰かが「スマホを探す」を使うと、その人の今の位置が鍵付きの合図に入ってあなたのスマホに届きます。その人が30m以内にいるときだけ音が鳴り、位置は残しません。</li>
 <li>当社サーバーは公的機関（韓国行政安全部、韓国気象庁、USGS、GDACS）の災害警報を集め、その警報が今いる場所に当たるかどうかはスマホが自分で判断します。</li>
