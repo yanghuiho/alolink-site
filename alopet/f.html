@@ -1,0 +1,18 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><title>알로펫 가족 초대</title>
+<style>@font-face{font-family:Pretendard;src:url(../fonts/PretendardVariable.woff2) format('woff2');font-weight:45 920}
+*{box-sizing:border-box;margin:0}html,body{min-height:100%;background:#120E26;color:#F3EFFF;font:500 16px/1.55 Pretendard,'Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif;word-break:keep-all}
+main{max-width:460px;margin:0 auto;padding:32px 20px 40px;display:flex;flex-direction:column;gap:14px}
+.brand{font-size:14px;font-weight:800;color:#C9C3F0}h1{font-size:26px;line-height:1.3}
+.card{background:rgba(255,255,255,.06);border:1px solid rgba(185,163,255,.45);border-radius:22px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.btn{display:flex;align-items:center;justify-content:center;height:54px;border-radius:16px;font-weight:800;font-size:17px;text-decoration:none;background:linear-gradient(90deg,#C9BBFF,#FFC9A8);color:#14112E;border:0;width:100%;font-family:inherit}
+.ol{background:rgba(255,255,255,.1);color:#F3EFFF}.tiny{font-size:13.5px;color:#C9C3F0;line-height:1.5}.hide{display:none!important}</style></head>
+<body><main>
+<span class="brand">AloPet · 알로펫</span>
+<div id="ok" class="card hide"><h1>가족이 알로펫에 초대했어요</h1><span class="tiny">알로펫이 있으면 아래 버튼을 누르세요. 우리 아이 기록을 함께 남기게 돼요.</span><a id="go" class="btn">알로펫에서 열기</a><button id="cp" class="btn ol">초대 코드 복사</button><span class="tiny">버튼이 안 되면 알로펫 › 가족 › 초대 코드 넣기에 복사한 코드를 붙여 주세요.</span></div>
+<div id="no" class="card hide"><b>초대 링크가 잘렸어요</b><span class="tiny">받은 글을 끝까지 눌러 다시 열어 주세요.</span></div>
+<p class="tiny">초대 코드는 이 화면에서만 보이고 서버로 보내지 않아요. 기록은 가족 폰끼리 잠가서 주고받아요.</p>
+</main><script>
+(function(){var c=location.hash.slice(1);if(!/^[a-z2-7]{20}\.[A-Za-z0-9_-]{40,}$/.test(c)){document.getElementById('no').classList.remove('hide');return}
+document.getElementById('ok').classList.remove('hide');document.getElementById('go').href='alopet://f/'+c;
+document.getElementById('cp').onclick=function(){try{navigator.clipboard.writeText(c).then(function(){document.getElementById('cp').textContent='복사했어요'})}catch(e){}};})();
+</script></body></html>
