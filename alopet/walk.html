@@ -1,0 +1,28 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1"><meta name="robots" content="noindex"><meta name="referrer" content="strict-origin"><title>산책 지도</title>
+<style>@font-face{font-family:Pretendard;src:url(../fonts/PretendardVariable.woff2) format('woff2');font-weight:45 920}
+html,body{margin:0;height:100%;background:#1E1940;overflow:hidden}#map{position:absolute;inset:0;opacity:0;transition:opacity .6s}#map.on{opacity:1}
+#m{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:24px;text-align:center;font:700 15px/1.6 Pretendard,sans-serif;color:#F2EFFF;word-break:keep-all;opacity:0;transition:opacity .6s;pointer-events:none}#m.on{opacity:1}
+.dot{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font:900 13px/1 Pretendard,sans-serif;color:#1B1538;box-shadow:0 0 0 5px rgba(255,255,255,.28),0 2px 6px rgba(0,0,0,.35)}
+.dot b{position:absolute;top:-9px;right:-9px;min-width:16px;height:16px;border-radius:8px;background:#1B1538;color:#fff;font:800 10px/16px Pretendard,sans-serif;text-align:center;padding:0 3px}</style></head>
+<body><div id="map"></div><div id="m"></div><script>
+// 알로펫 앱 안에서만 여는 산책 지도. 경로·기분 점은 앱이 postMessage로 넘김 — 이 홈페이지 서버로는 오지 않음 (네이버 지도 그리기에만 씀)
+(function(){
+var el=document.getElementById('map'),m=document.getElementById('m'),map=null,line=null,mk=[],last=null;
+function say(t){m.textContent=t;m.classList.toggle('on',!!t)}
+say('지도를 불러오고 있어요');
+function draw(d){last=d;if(!map)return;mk.forEach(function(x){x.setMap(null)});mk=[];if(line){line.setMap(null);line=null}
+ var b=new naver.maps.LatLngBounds(),n=0,P=(d.pts||[]).map(function(p){var q=new naver.maps.LatLng(p[0],p[1]);b.extend(q);n++;return q});
+ if(P.length>1)line=new naver.maps.Polyline({map:map,path:P,strokeColor:'#FF9A6B',strokeWeight:5,strokeOpacity:.85,strokeLineCap:'round',strokeLineJoin:'round'});
+ (d.pl||[]).forEach(function(x){var q=new naver.maps.LatLng(x.lat,x.lon);b.extend(q);n++;
+  mk.push(new naver.maps.Marker({map:map,position:q,title:x.n,icon:{content:'<div class="dot" style="background:'+x.c+'">'+x.g+(x.cnt>1?'<b>'+x.cnt+'</b>':'')+'</div>',anchor:new naver.maps.Point(13,13)}}))});
+ if(!n){say('아직 산책 길이 없어요');return}say('');
+ if(n===1)map.setCenter(b.getCenter()),map.setZoom(17);else map.fitBounds(b,{top:28,right:28,bottom:28,left:28})}
+window.addEventListener('message',function(e){var d=e.data;if(d&&d.alopet==='walk')draw(d)});
+var s=document.createElement('script');s.src='https://oapi.map.naver.com/openapi/v3/maps.js?ncpKeyId=9lymahn02n';
+s.onerror=function(){say('지도를 불러오지 못했어요 · 인터넷을 확인해 주세요')};
+s.onload=function(){try{map=new naver.maps.Map(el,{zoom:15,center:new naver.maps.LatLng(37.5446,127.0559),scaleControl:false,mapDataControl:false,logoControlOptions:{position:naver.maps.Position.BOTTOM_LEFT}});
+ el.classList.add('on');if(last)draw(last);parent.postMessage({alopet:'walkReady'},'*')}catch(e){say('지도를 불러오지 못했어요')}};
+window.navermap_authFailure=function(){say('지도 인증에 실패했어요')};
+document.head.appendChild(s);
+})();
+</script></body></html>
