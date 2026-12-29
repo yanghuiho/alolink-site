@@ -53,3 +53,9 @@ m=importlib.import_module('alolink');os.makedirs(os.path.join(root,'alolink'),ex
 secs=[(l,h.replace('{OFFICER_KO}',OFFICER['KO']).replace('{OFFICER_EN}',OFFICER['EN']).replace('{OFFICER_ES}',OFFICER['ES'])) for l,h in m.S]
 open(os.path.join(root,'alolink','privacy.html'),'w').write(fix4(page(secs,brand='ALOLINK',app='ALOLINK')))
 print('alolink built')
+# 알로펫(12.30): 한국어·영어·스페인어·일본어 — 폴더 alopet
+OFFICER['JA']='ALOLINK 代表（個人情報保護責任者）'
+m=importlib.import_module('alopet');os.makedirs(os.path.join(root,'alopet'),exist_ok=True)
+secs=[(l,h.replace('{OFFICER_KO}',OFFICER['KO']).replace('{OFFICER_EN}',OFFICER['EN']).replace('{OFFICER_ES}',OFFICER['ES']).replace('{OFFICER_JA}',OFFICER['JA'])) for l,h in m.S]
+open(os.path.join(root,'alopet','privacy.html'),'w').write(fix4(page(secs,brand='ALOLINK · AloPet',app='AloPet')))
+print('alopet built')
