@@ -42,7 +42,7 @@ P_KO = """
 <p>가족 방을 만들면 폰이 열쇠를 만들고, 열쇠는 초대 링크 안에만 들어 있습니다. 기록은 폰에서 잠근 뒤 회사 서버에 맡겨지고, 같은 열쇠를 가진 가족 폰만 열 수 있습니다. 회사는 내용을 볼 수 없습니다. 맡긴 상자는 120일이 지나면 지워지고, 400일 동안 아무도 쓰지 않은 방은 통째로 지워집니다. 알로링크 앱이 있으면 초대 링크를 이용자가 고른 그룹 사람에게만 전할 수 있습니다.</p>
 
 <h2>5. 백업</h2>
-<p>백업 파일은 이용자가 고른 곳에 저장되며, 회사는 그 파일을 받지 않습니다.</p>
+<p>폰의 구글 백업이 켜져 있으면 안드로이드가 앱의 기록·사진·설정을 이용자의 구글 계정에 자동으로 백업합니다(앱마다 25MB까지). 이 백업은 구글이 이용자의 계정으로 처리하며 회사는 볼 수 없습니다. 원하지 않으면 폰 설정에서 끌 수 있습니다. 따로 만드는 백업 파일은 이용자가 고른 곳에 저장되며, 회사는 그 파일을 받지 않습니다.</p>
 
 <h2>6. 결제</h2>
 <p>구독 결제는 구글 플레이가 처리합니다. 회사는 카드 등 결제 수단 정보를 받지 않습니다.</p>
@@ -117,7 +117,7 @@ P_EN = """
 <p>When you create a family room, your phone makes a key that exists only inside the invite link. Records are locked on your phone before being left on our server, and only family phones with the same key can open them. We cannot see the contents. Stored boxes are deleted after 120 days, and a room nobody has used for 400 days is deleted entirely. If you have the ALOLINK app, you can pass the invite link only to the group members you choose.</p>
 
 <h2>5. Backup</h2>
-<p>Backup files are saved where you choose. We never receive them.</p>
+<p>If Google backup is on in your phone's settings, Android automatically backs up the app's records, photos and settings to your own Google account (up to 25 MB per app). Google handles this backup under your account, and we cannot see it. You can turn it off in your phone's settings. Backup files you make yourself are saved where you choose, and we never receive them.</p>
 
 <h2>6. Payments</h2>
 <p>Subscription payments are handled by Google Play. We never receive card or other payment details.</p>
@@ -192,7 +192,7 @@ P_ES = """
 <p>Al crear una sala familiar, tu teléfono genera una clave que solo está dentro del enlace de invitación. Los registros se cifran en tu teléfono antes de dejarse en nuestro servidor, y solo los teléfonos de la familia con la misma clave pueden abrirlos. Nosotros no podemos ver el contenido. Las cajas guardadas se borran a los 120 días, y una sala que nadie usa durante 400 días se borra por completo. Si tienes la app ALOLINK, puedes pasar el enlace solo a las personas del grupo que elijas.</p>
 
 <h2>5. Copias de seguridad</h2>
-<p>Las copias se guardan donde tú elijas. Nunca las recibimos.</p>
+<p>Si la copia de seguridad de Google está activada en los ajustes del teléfono, Android guarda automáticamente los registros, las fotos y los ajustes de la app en tu propia cuenta de Google (hasta 25 MB por app). Google gestiona esa copia con tu cuenta y nosotros no podemos verla. Puedes desactivarla en los ajustes del teléfono. Las copias que haces tú se guardan donde elijas y nunca las recibimos.</p>
 
 <h2>6. Pagos</h2>
 <p>Los pagos de la suscripción los gestiona Google Play. No recibimos datos de tarjetas ni de otros medios de pago.</p>
@@ -267,7 +267,7 @@ P_JA = """
 <p>家族ルームを作ると、スマートフォンが鍵を作ります。鍵は招待リンクの中にだけ入っています。記録はスマートフォンで鍵をかけてから当社サーバーに預けられ、同じ鍵を持つ家族のスマートフォンだけが開けます。当社は中身を見られません。預けた箱は120日たつと削除され、400日間だれも使っていないルームは丸ごと削除されます。ALOLINK アプリがあれば、招待リンクを利用者が選んだグループのメンバーにだけ届けられます。</p>
 
 <h2>5. バックアップ</h2>
-<p>バックアップファイルは利用者が選んだ場所に保存され、当社は受け取りません。</p>
+<p>スマートフォンの Google バックアップがオンになっていると、Android が本アプリの記録・写真・設定を利用者の Google アカウントに自動でバックアップします（アプリごとに25MBまで）。このバックアップは Google が利用者のアカウントで処理し、当社は見ることができません。スマートフォンの設定でオフにできます。ご自身で作るバックアップファイルは利用者が選んだ場所に保存され、当社は受け取りません。</p>
 
 <h2>6. 支払い</h2>
 <p>サブスクリプションの支払いは Google Play が処理します。当社はカードなどの支払い情報を受け取りません。</p>
