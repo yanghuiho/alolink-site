@@ -9,20 +9,22 @@ root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 C = json.load(open(os.path.join(root, '_src/site.json'))); E = html.escape
 APPS = [a for a in C['apps'] if a.get('open')]; MAIL = C['mail']
 
+SITE_LD = '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@type": "WebSite", "name": "알로링크", "alternateName": ["ALOLINK", "알로링크 ALOLINK"], "url": C['url'] + '/'}, ensure_ascii=False) + '</script>'
+
 def page(title, desc, body, path, on='', up='', js=()):
     cur = lambda k: ' aria-current="page"' if k == on else ''
     canon = C['url'] + '/' + ('' if path == 'index.html' else path)
     return f'''<!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(title)}</title><meta name="description" content="{E(desc)}">
-<link rel="canonical" href="{canon}"><meta property="og:type" content="website"><meta property="og:site_name" content="ALOLINK"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{canon}"><meta property="og:image" content="{C['url']}/img/og.png"><meta name="theme-color" content="#0B0A1F">
+<link rel="canonical" href="{canon}"><meta property="og:type" content="website"><meta property="og:site_name" content="ALOLINK"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{canon}"><meta property="og:image" content="{C['url']}/img/og.png"><meta name="theme-color" content="#0B0A1F">{SITE_LD if path == 'index.html' else ''}
 <link rel="icon" href="{up}img/orb-s.webp"><link rel="preload" href="{up}fonts/home.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="{up}home.css"></head><body>
 <a class="skip" href="#main">본문으로 바로 가기</a>
-<header><div class="in"><a class="word" href="{up}index.html"><i></i>ALOLINK</a><nav aria-label="메뉴"><a class="opt" href="{up}index.html#why">하는 일</a><a href="{up}index.html#apps"{cur('apps')}>서비스</a><a href="{up}help.html"{cur('help')}>도움말</a><a href="{up}help.html#ask">문의</a></nav></div></header>
+<header><div class="in"><a class="word" href="/"><i></i>ALOLINK</a><nav aria-label="메뉴"><a class="opt" href="/#why">하는 일</a><a href="/#apps"{cur('apps')}>서비스</a><a href="{up}help.html"{cur('help')}>도움말</a><a href="{up}help.html#ask">문의</a></nav></div></header>
 <main id="main">
 {body}
 </main>
-<footer><div class="in"><a class="word" href="{up}index.html"><i></i>ALOLINK</a><span>알로링크</span><div class="r"><a href="mailto:{MAIL}">{MAIL}</a><a href="{up}help.html#policy">약관과 처리방침</a></div>{f'<p class="biz">{E(C["biz"])}</p>' if C['biz'] else ''}</div></footer>
+<footer><div class="in"><a class="word" href="/"><i></i>ALOLINK</a><span>알로링크</span><div class="r"><a href="mailto:{MAIL}">{MAIL}</a><a href="{up}help.html#policy">약관과 처리방침</a></div>{f'<p class="biz">{E(C["biz"])}</p>' if C['biz'] else ''}</div></footer>
 {''.join(f'<script src="{up}{j}" defer></script>' for j in js)}
 </body></html>
 '''
@@ -79,7 +81,7 @@ $('#copy').addEventListener('click',async()=>{try{await navigator.clipboard.writ
 '''.replace('__MAIL__', MAIL)
 out = {'index.html': page('알로링크 ALOLINK', '소중한 것을 잇는 기술. 사람과 동물의 안전, 편리한 하루, 어제보다 나은 나를 돕는 휴대폰 서비스를 만듭니다.', HOME, 'index.html', js=('orb.js', 'site.js')),
  'help.html': page('도움말과 문의 | 알로링크', '알로링크에 자주 묻는 질문과 문의하기.', HELP, 'help.html', 'help', js=('site.js',)),
- '404.html': page('페이지를 찾을 수 없습니다 | 알로링크', '주소를 다시 확인해 주세요.', '<section class="top" style="min-height:62vh"><div class="in"><h1>이 주소에는<br>페이지가 없습니다</h1><p>주소가 바뀌었거나 잘못 적혔을 수 있습니다.</p><div class="row" style="margin-top:32px"><a class="btn pri" href="/index.html">처음으로</a><a class="btn" href="/help.html">도움말 보기</a></div></div></section>', '404.html', up='/'),
+ '404.html': page('페이지를 찾을 수 없습니다 | 알로링크', '주소를 다시 확인해 주세요.', '<section class="top" style="min-height:62vh"><div class="in"><h1>이 주소에는<br>페이지가 없습니다</h1><p>주소가 바뀌었거나 잘못 적혔을 수 있습니다.</p><div class="row" style="margin-top:32px"><a class="btn pri" href="/">처음으로</a><a class="btn" href="/help.html">도움말 보기</a></div></div></section>', '404.html', up='/'),
  'site.js': SITE_JS}
 for a in APPS:
     pol2 = f'<a class="btn" href="../{a["privacy"]}">개인정보 처리방침</a>' + (f'<a class="btn" href="../{a["terms"]}">이용약관</a>' if a.get('terms') else '')
